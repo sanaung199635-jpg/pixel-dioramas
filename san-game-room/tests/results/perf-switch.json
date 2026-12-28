@@ -1,0 +1,65 @@
+{
+ "at": "2026-12-28T04:38:51.460Z",
+ "显卡与测试前占用": "NVIDIA GeForce RTX 4070 SUPER, 2 %",
+ "rows": [
+  {
+   "初始": {
+    "几何体": 712,
+    "贴图": 173,
+    "程序": 99
+   }
+  },
+  {
+   "操作": "__sgr.setRoom({env:'white'})",
+   "最长停顿ms": 500
+  },
+  {
+   "操作": "__sgr.setRoom({env:'cyber'})",
+   "最长停顿ms": 448
+  },
+  {
+   "操作": "__sgr.setRoom({env:'wood'})",
+   "最长停顿ms": 491
+  },
+  {
+   "操作": "__sgr.setRoom({env:'bangkok'})",
+   "最长停顿ms": 380
+  },
+  {
+   "操作": "__sgr.setRoom({time:'day'})",
+   "最长停顿ms": 55
+  },
+  {
+   "操作": "__sgr.setRoom({color:'clear'})",
+   "最长停顿ms": 41
+  },
+  {
+   "操作": "__sgr.setView('teardown')",
+   "最长停顿ms": 526
+  },
+  {
+   "操作": "__sgr.setRoom({explode:1})",
+   "最长停顿ms": 28
+  },
+  {
+   "操作": "__sgr.setRoom({isolated:'fan',part:'fan'})",
+   "最长停顿ms": 34
+  },
+  {
+   "操作": "__sgr.setView('sofa')",
+   "最长停顿ms": 18
+  },
+  {
+   "一轮后": {
+    "几何体": 712,
+    "贴图": 208,
+    "程序": 120
+   },
+   "再切8次后": {
+    "几何体": 712,
+    "贴图": 206,
+    "程序": 120
+   }
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self' data: blob:; script-src 'self' 'unsafe-inline' 'unsafe-eval' 'wasm-unsafe-eval' data: blob:; style-src 'self' 'unsafe-inline' data:; connect-src 'self' data: blob:; media-src 'self' data: blob:; img-src 'self' data: blob:; font-src 'self' data:; worker-src 'self' blob: data:; form-action 'none'; base-uri 'none'">
+<script src="../_runtime/shim.js"></script>
+<script src="adapter.js"></script>
+
+<title>Mini Golf Mania</title>
+<style>html,body{margin:0;height:100%;overflow:hidden;background:#8fd3ff;font-family:"Microsoft YaHei","PingFang SC",sans-serif;color:#fff}
+#wrap,#c{position:absolute;inset:0;width:100%;height:100%;display:block}
+.l{position:absolute;opacity:0;transition:opacity .35s;pointer-events:none}.l.on{opacity:1}
+#hud{left:48px;top:40px;right:48px;display:flex;justify-content:space-between;align-items:flex-start}
+.box{background:rgba(12,40,34,.72);border-radius:22px;padding:18px 30px;backdrop-filter:blur(8px);box-shadow:0 10px 30px rgba(0,0,0,.25)}
+.box b{font-size:40px}.box small{font-size:24px;opacity:.85;margin-left:18px}
+#strokes{font-size:64px;font-weight:800;line-height:1}.lab{font-size:22px;opacity:.8}
+#who{font-size:26px;font-weight:700}.p0{color:#7cc4ff}.p1{color:#ff8b8b}
+#pow{left:50%;bottom:120px;width:640px;margin-left:-320px;height:30px;border-radius:15px;background:rgba(0,0,0,.45);overflow:hidden;border:3px solid rgba(255,255,255,.8);transition:opacity .1s}
+#bar{height:100%;background:linear-gradient(90deg,#6be675,#ffe14d 55%,#ff4d4d);transform-origin:0 50%;transform:scaleX(0)}
+#title{inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;background:linear-gradient(rgba(6,40,60,.25),rgba(6,30,40,.7))}
+#title h1{font-size:120px;margin:0;letter-spacing:4px;text-shadow:0 10px 0 #0b5b3f,0 24px 40px rgba(0,0,0,.4)}
+#title p{font-size:36px;margin:14px}.tag{background:#ff6b4a;border-radius:30px;padding:8px 30px}
+.start{margin-top:50px!important;font-size:42px!important;animation:b 1.4s infinite alternate}@keyframes b{to{opacity:.45}}
+#card{inset:0;background:rgba(5,30,30,.82);display:flex;flex-direction:column;align-items:center;justify-content:center}
+#card h2{font-size:72px;margin:0 0 30px}table{border-collapse:collapse;font-size:34px;text-align:center}td,th{padding:16px 24px;border-bottom:2px solid rgba(255,255,255,.14)}
+.par{opacity:.65}.good{color:#6be675;font-weight:800}.bad{color:#ffb35c}#cardh{font-size:36px;margin-top:44px}
+#toast{position:absolute;top:26%;left:0;right:0;text-align:center;font-size:76px;font-weight:800;text-shadow:0 6px 24px rgba(0,0,0,.6);opacity:0;pointer-events:none}
+#toast.go{animation:t 2s both}@keyframes t{0%{opacity:0;transform:scale(.7)}12%{opacity:1;transform:scale(1)}80%{opacity:1}100%{opacity:0}}
+#hint{position:absolute;left:0;right:0;bottom:36px;text-align:center;font-size:24px;text-shadow:0 2px 6px #000;opacity:.92}#hint b,#cardh b{background:#fff;color:#123;border-radius:20px;padding:2px 12px;margin:0 6px}
+</style>
+</head>
+<body>
+<div id="wrap"><canvas id="c"></canvas></div>
+<div id="hud" class="l"><div class="box"><b id="hole"></b><small id="par"></small><div id="who"></div><div class="lab" id="total"></div></div>
+<div class="box" style="text-align:center"><div class="lab">杆数</div><div id="strokes">0</div></div></div>
+<div id="pow" class="l"><div id="bar"></div></div>
+<div id="toast"></div>
+<div id="hint"><b>左摇杆</b>瞄准<b>按住 ✕</b>蓄力，松开击球<b>○</b>取消<b>L1</b>微调<b>△</b>俯瞰<b>右摇杆</b>镜头　鼠标：从球往后拖拽</div>
+<div id="card" class="l"><h2 id="cardt"></h2><table id="table"></table><div id="cardh"></div></div>
+<div id="title" class="l"><h1>MINI GOLF MANIA</h1><p id="resume"></p><p><span class="tag" id="mode"></span></p><p id="best"></p><p class="start">按 ✕ 开球</p></div>
+
+<script type="module" src="game.js"></script>
+</body>
+</html>

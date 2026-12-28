@@ -1,0 +1,120 @@
+{
+ "name": "power",
+ "at": "2026-12-28T04:29:50.190Z",
+ "url": "http://localhost:5191/",
+ "seconds": 32.5,
+ "checks": [
+  {
+   "name": "关机：灯灭、风扇停",
+   "ok": true,
+   "detail": {
+    "c": "cdd5ff",
+    "k": 0,
+    "fan": 0
+   }
+  },
+  {
+   "name": "主机关闭时电视显示无信号",
+   "ok": true
+  },
+  {
+   "name": "点机身电源键开机",
+   "ok": true
+  },
+  {
+   "name": "开机自动切到主机输入源",
+   "ok": true
+  },
+  {
+   "name": "运行：白蓝色灯、风扇转动",
+   "ok": true,
+   "detail": {
+    "c": "cfe3ff",
+    "k": 0.75,
+    "fan": 0.61
+   }
+  },
+  {
+   "name": "游戏中风扇加速",
+   "ok": true,
+   "detail": {
+    "c": "5aa6ff",
+    "k": 0.6,
+    "fan": 0.96
+   }
+  },
+  {
+   "name": "睡眠：橙色呼吸灯",
+   "ok": true,
+   "detail": {
+    "c": "ff8a2b",
+    "k": 0.51,
+    "fan": 0.38
+   }
+  },
+  {
+   "name": "风扇惯性渐停",
+   "ok": true,
+   "detail": [
+    0.38,
+    0.22
+   ]
+  },
+  {
+   "name": "唤醒后保留游戏",
+   "ok": true
+  },
+  {
+   "name": "切换输入源后无信号",
+   "ok": true
+  },
+  {
+   "name": "关闭电视后黑屏",
+   "ok": true,
+   "detail": {
+    "avg": 2.8,
+    "max": 17.4,
+    "sd": 3
+   }
+  },
+  {
+   "name": "亮度调节生效",
+   "ok": true,
+   "detail": [
+    35,
+    71.2
+   ]
+  },
+  {
+   "name": "重启前提示关闭游戏",
+   "ok": true
+  },
+  {
+   "name": "重新启动",
+   "ok": true
+  },
+  {
+   "name": "关机",
+   "ok": true
+  },
+  {
+   "name": "关机后电视无信号",
+   "ok": true
+  },
+  {
+   "name": "无脚本错误",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "name": "无外部网络请求",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "name": "无缺失文件",
+   "ok": true,
+   "detail": []
+  }
+ ]
+}

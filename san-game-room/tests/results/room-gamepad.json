@@ -1,0 +1,80 @@
+{
+ "name": "gamepad",
+ "at": "2026-12-28T04:29:17.673Z",
+ "url": "http://localhost:5191/",
+ "seconds": 27.2,
+ "checks": [
+  {
+   "name": "检测到手柄并提示",
+   "ok": true
+  },
+  {
+   "name": "PS 键开机",
+   "ok": true
+  },
+  {
+   "name": "✕ 登录进入主页",
+   "ok": true
+  },
+  {
+   "name": "十字键移动焦点",
+   "ok": true,
+   "detail": [
+    "c-racing",
+    "c-pixel-pitch"
+   ]
+  },
+  {
+   "name": "左摇杆移动焦点",
+   "ok": true,
+   "detail": "c-racing"
+  },
+  {
+   "name": "摇杆死区",
+   "ok": true,
+   "detail": {
+    "死区内": 0,
+    "死区外": 0.56
+   }
+  },
+  {
+   "name": "扳机为线性",
+   "ok": true
+  },
+  {
+   "name": "第二只手柄自动成为 P2",
+   "ok": true
+  },
+  {
+   "name": "P2 输入送达游戏",
+   "ok": true
+  },
+  {
+   "name": "P1 不受 P2 影响",
+   "ok": true
+  },
+  {
+   "name": "振动指令下发",
+   "ok": true
+  },
+  {
+   "name": "断开后自动暂停并提示",
+   "ok": true
+  },
+  {
+   "name": "无脚本错误",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "name": "无外部网络请求",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "name": "无缺失文件",
+   "ok": true,
+   "detail": []
+  }
+ ]
+}

@@ -1,0 +1,5 @@
+GSAP 3.15.1
+Copyright 2008-2025, GreenSock. All rights reserved.
+Standard 'no charge' license: https://gsap.com/standard-license.
+
+GSAP 以“标准免费许可”发布，可在网站、应用与游戏中免费使用；禁止用于与 Webflow 竞争的可视化动画构建工具。

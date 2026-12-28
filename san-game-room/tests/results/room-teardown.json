@@ -1,0 +1,165 @@
+{
+ "name": "teardown",
+ "at": "2026-12-28T04:25:45.226Z",
+ "url": "http://localhost:5191/",
+ "seconds": 62.6,
+ "checks": [
+  {
+   "name": "console：零件清单",
+   "ok": true
+  },
+  {
+   "name": "console：显示中英文名、作用与位置",
+   "ok": true
+  },
+  {
+   "name": "console：只显示选中零件",
+   "ok": true,
+   "detail": 1
+  },
+  {
+   "name": "console：上下、左右都能翻转",
+   "ok": true,
+   "detail": [
+    151,
+    108
+   ]
+  },
+  {
+   "name": "console：翻转后零件清晰可见",
+   "ok": true,
+   "detail": {
+    "avg": 108.4,
+    "max": 189.9,
+    "sd": 43.1
+   }
+  },
+  {
+   "name": "console：点空白处不退出",
+   "ok": true
+  },
+  {
+   "name": "console：返回整机",
+   "ok": true
+  },
+  {
+   "name": "console：滑块控制拆解程度",
+   "ok": true,
+   "detail": 0.5
+  },
+  {
+   "name": "pad：零件清单",
+   "ok": true
+  },
+  {
+   "name": "pad：显示中英文名、作用与位置",
+   "ok": true
+  },
+  {
+   "name": "pad：只显示选中零件",
+   "ok": true,
+   "detail": 1
+  },
+  {
+   "name": "pad：上下、左右都能翻转",
+   "ok": true,
+   "detail": [
+    153,
+    106
+   ]
+  },
+  {
+   "name": "pad：翻转后零件清晰可见",
+   "ok": true,
+   "detail": {
+    "avg": 70.6,
+    "max": 197.1,
+    "sd": 24.6
+   }
+  },
+  {
+   "name": "pad：点空白处不退出",
+   "ok": true
+  },
+  {
+   "name": "pad：返回整机",
+   "ok": true
+  },
+  {
+   "name": "pad：滑块控制拆解程度",
+   "ok": true,
+   "detail": 0.5
+  },
+  {
+   "name": "tv：零件清单",
+   "ok": true
+  },
+  {
+   "name": "tv：显示中英文名、作用与位置",
+   "ok": true
+  },
+  {
+   "name": "tv：只显示选中零件",
+   "ok": true,
+   "detail": 1
+  },
+  {
+   "name": "tv：上下、左右都能翻转",
+   "ok": true,
+   "detail": [
+    151,
+    107
+   ]
+  },
+  {
+   "name": "tv：翻转后零件清晰可见",
+   "ok": true,
+   "detail": {
+    "avg": 52.8,
+    "max": 111.6,
+    "sd": 14.6
+   }
+  },
+  {
+   "name": "tv：点空白处不退出",
+   "ok": true
+  },
+  {
+   "name": "tv：返回整机",
+   "ok": true
+  },
+  {
+   "name": "tv：滑块控制拆解程度",
+   "ok": true,
+   "detail": 0.5
+  },
+  {
+   "name": "直接点击 3D 零件选中",
+   "ok": true,
+   "detail": "fan"
+  },
+  {
+   "name": "成就：完全拆解",
+   "ok": true
+  },
+  {
+   "name": "返回房间",
+   "ok": true
+  },
+  {
+   "name": "无脚本错误",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "name": "无外部网络请求",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "name": "无缺失文件",
+   "ok": true,
+   "detail": []
+  }
+ ]
+}

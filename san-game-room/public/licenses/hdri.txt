@@ -1,0 +1,12 @@
+摄影棚环境光照片（HDRI），用于产品展示页的反射与照明。两张均来自 Poly Haven，以 CC0 1.0（公有领域贡献）发布，可自由使用，无需署名；此处列出作者以示感谢。
+
+public/hdri/studio.hdr
+  Monochrome Studio 02 — Grzegorz Wronkowski
+  https://polyhaven.com/a/monochrome_studio_02
+
+public/hdri/living.hdr、public/hdri/living.jpg（由同一张转换的背景图）
+  Brown Photostudio 02 — Sergej Majboroda
+  https://polyhaven.com/a/brown_photostudio_02
+
+许可：https://polyhaven.com/license  ·  https://creativecommons.org/publicdomain/zero/1.0/
+文件已随项目打包，运行时不联网下载。

@@ -1,0 +1,30 @@
+[
+ {
+  "id": "trex",
+  "events": [
+   "over {\"score\":26}"
+  ],
+  "trophies": [
+   "boot"
+  ],
+  "best": 26
+ },
+ {
+  "id": "tower",
+  "events": [
+   "floor {\"floors\":1}"
+  ],
+  "trophies": [
+   "boot"
+  ],
+  "best": null
+ },
+ {
+  "id": "neon-rumble",
+  "events": [],
+  "trophies": [
+   "boot"
+  ],
+  "best": null
+ }
+]
