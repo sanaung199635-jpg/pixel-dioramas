@@ -54,14 +54,15 @@ export class AssetLoader {
 
     // Load PBR Trim Sheet textures (GLTF convention requires flipY = false)
     if (this.manifest.trimSheet) {
-      const diffTex = await this.textureLoader.loadAsync("" + this.manifest.trimSheet.diffuse);
+      const sheet = this.manifest.trimSheet;
+      const [diffTex, normTex, roughTex] = await Promise.all(
+        [sheet.diffuse, sheet.normal, sheet.roughness].map((url) => this.textureLoader.loadAsync("" + url))
+      );
       diffTex.colorSpace = THREE.SRGBColorSpace;
       diffTex.flipY = false;
 
-      const normTex = await this.textureLoader.loadAsync("" + this.manifest.trimSheet.normal);
       normTex.flipY = false;
 
-      const roughTex = await this.textureLoader.loadAsync("" + this.manifest.trimSheet.roughness);
       roughTex.flipY = false;
 
       this.sharedMaterial = new THREE.MeshStandardMaterial({
@@ -77,15 +78,13 @@ export class AssetLoader {
     this.carnivalTurfMaterial = createCarnivalTurfMaterial();
     this.pondWaterMaterial = createPondWaterMaterial();
 
-    // Preload and parse all pieces in manifest
-    for (const [id, meta] of Object.entries(this.manifest.pieces)) {
-      await this.loadPiece(id, meta);
-    }
+    // SAN GAME ROOM: download every piece at once (one by one took ~30 s over the network), then register in manifest order
+    const pieces = Object.entries(this.manifest.pieces);
+    const scenes = await Promise.all(pieces.map(async ([, meta]) => (await this.loader.loadAsync("" + meta.glbPath)).scene));
+    pieces.forEach(([id, meta], i) => this.registerPiece(id, meta, scenes[i]));
   }
 
-  private async loadPiece(id: string, meta: KitPieceMetadata): Promise<void> {
-    const gltf = await this.loader.loadAsync("" + meta.glbPath);
-    const root = gltf.scene;
+  private registerPiece(id: string, meta: KitPieceMetadata, root: THREE.Group): void {
 
     const visualGroup = new THREE.Group();
     visualGroup.name = `Visual_${id}`;
