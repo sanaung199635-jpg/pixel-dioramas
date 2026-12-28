@@ -1,0 +1,25 @@
+真实扫描材质与模型，来自 Poly Haven，以 CC0 1.0（公有领域贡献）发布，可自由使用，无需署名。
+文件已压缩为 KTX2 随项目打包，运行时不联网下载。
+
+胡桃木饰面 — black_walnut_veneer_02
+  https://polyhaven.com/a/black_walnut_veneer_02
+深色木地板 — wood_floor
+  https://polyhaven.com/a/wood_floor
+亚麻窗帘 — rough_linen
+  https://polyhaven.com/a/rough_linen
+羊毛靠垫 — caban
+  https://polyhaven.com/a/caban
+橡木饰面 — oak_veneer_01
+  https://polyhaven.com/a/oak_veneer_01
+橡木地板 — laminate_floor_03
+  https://polyhaven.com/a/laminate_floor_03
+红砖 — red_brick_03
+  https://polyhaven.com/a/red_brick_03
+圈圈绒 — curly_teddy_natural
+  https://polyhaven.com/a/curly_teddy_natural
+发财树（模型） — pachira_aquatica_01
+  https://polyhaven.com/a/pachira_aquatica_01
+陶瓷花瓶（模型） — ceramic_vase_01
+  https://polyhaven.com/a/ceramic_vase_01
+
+许可：https://polyhaven.com/license  ·  https://creativecommons.org/publicdomain/zero/1.0/

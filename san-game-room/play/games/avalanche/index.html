@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self' data: blob:; script-src 'self' 'unsafe-inline' 'unsafe-eval' 'wasm-unsafe-eval' data: blob:; style-src 'self' 'unsafe-inline' data:; connect-src 'self' data: blob:; media-src 'self' data: blob:; img-src 'self' data: blob:; font-src 'self' data:; worker-src 'self' blob: data:; form-action 'none'; base-uri 'none'">
+<script src="../_runtime/shim.js"></script>
+<script src="adapter.js"></script>
+
+<title>Avalanche Run</title>
+<style>html,body{margin:0;height:100%;background:#f2f7ff;overflow:hidden}canvas{display:block;width:100vw;height:100vh;outline:none}</style>
+</head>
+<body>
+<canvas id="game" tabindex="0"></canvas>
+<script type="module" src="game.js"></script>
+</body>
+</html>

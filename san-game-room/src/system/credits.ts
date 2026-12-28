@@ -1,0 +1,21 @@
+export interface Lib { name: string; by: string; license: string; file?: string; note?: string }
+export const LIBS: Lib[] = [
+  { name: 'Three.js', by: 'three.js authors', license: 'MIT', file: 'licenses/three.txt' },
+  { name: 'React / React DOM', by: 'Meta Platforms, Inc. and affiliates', license: 'MIT', file: 'licenses/react.txt' },
+  { name: 'React Three Fiber', by: 'Poimandres', license: 'MIT', file: 'licenses/r3f.txt' },
+  { name: 'GSAP', by: 'GreenSock / Webflow', license: 'GSAP 标准许可（免费）', file: 'licenses/gsap.txt' },
+  { name: 'Zustand', by: 'Paul Henschel', license: 'MIT', file: 'licenses/zustand.txt' },
+  { name: 'idb', by: 'Jake Archibald', license: 'ISC', file: 'licenses/idb.txt' },
+  { name: 'camera-controls', by: 'yomotsu', license: 'MIT', file: 'licenses/camera-controls.txt' },
+  { name: 'three-mesh-bvh / three-bvh-csg', by: 'Garrett Johnson', license: 'MIT', file: 'licenses/three-bvh.txt' },
+  { name: 'Rapier（高尔夫物理）', by: 'Dimforge', license: 'Apache-2.0', file: 'licenses/rapier.txt' },
+  { name: 'crashcat（赛车物理）', by: 'crashcat authors', license: 'MIT', file: 'licenses/crashcat.txt' },
+  { name: 'Barlow Condensed / Orbitron / Rajdhani / Bungee 字体', by: 'The Barlow, Orbitron, Rajdhani, Bungee Project Authors', license: 'SIL OFL 1.1', file: 'licenses/fonts-ofl.txt' },
+  { name: 'Clear Sans 字体（2048）', by: 'Intel Corporation', license: 'Apache-2.0', file: 'licenses/clear-sans.txt' },
+  { name: '摄影棚环境光照片（HDRI）两张', by: 'Grzegorz Wronkowski、Sergej Majboroda（Poly Haven）', license: 'CC0 1.0', file: 'licenses/hdri.txt' },
+  { name: '木材、织物、砖墙等扫描材质，发财树与花瓶模型', by: 'Poly Haven 及其创作者', license: 'CC0 1.0', file: 'licenses/polyhaven.txt' },
+  { name: '水泥、织物、金属与楼面等扫描材质', by: 'ambientCG（Lennart Demes）', license: 'CC0 1.0', file: 'licenses/ambientcg.txt' },
+  { name: '第一人称双手基础模型（WebXR Input Profiles）', by: 'Amazon', license: 'MIT', file: 'licenses/webxr-hands.txt' },
+  { name: 'Basis Universal 贴图解码器', by: 'Binomial LLC', license: 'Apache-2.0', file: 'licenses/basis.txt' },
+  { name: '高尔夫滚动音效 rolling.wav', by: 'Blender Foundation（Yo Frankie!）', license: 'CC BY 3.0', file: 'games/minigolf/sounds/CREDITS.md' },
+]

@@ -1,0 +1,4 @@
+# 原样保存，避免换行符被改写
+*.bat -text
+public/** -text
+play/** -text

@@ -1,0 +1,32 @@
+[
+ {
+  "id": "antigravity",
+  "events": [
+   "over {\"score\":9,\"distance\":3518}"
+  ],
+  "trophies": [
+   "boot"
+  ],
+  "best": 9
+ },
+ {
+  "id": "avalanche",
+  "events": [
+   "over {\"score\":46,\"meters\":46}"
+  ],
+  "trophies": [
+   "boot"
+  ],
+  "best": 46
+ },
+ {
+  "id": "pitch-duel",
+  "events": [
+   "goal {\"mine\":true}"
+  ],
+  "trophies": [
+   "boot"
+  ],
+  "best": null
+ }
+]

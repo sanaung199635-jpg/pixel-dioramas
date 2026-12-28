@@ -1,0 +1,94 @@
+{
+ "name": "disc",
+ "at": "2026-12-28T04:27:08.016Z",
+ "url": "http://localhost:5191/",
+ "seconds": 36.3,
+ "checks": [
+  {
+   "name": "点击架上的盒子拿起",
+   "ok": true,
+   "detail": "hop-twins"
+  },
+  {
+   "name": "显示游戏介绍",
+   "ok": true
+  },
+  {
+   "name": "拖动旋转盒子",
+   "ok": true
+  },
+  {
+   "name": "翻看背面",
+   "ok": true
+  },
+  {
+   "name": "打开盒子",
+   "ok": true
+  },
+  {
+   "name": "取出光盘",
+   "ok": true
+  },
+  {
+   "name": "没对准时不吸入",
+   "ok": true
+  },
+  {
+   "name": "拖到光驱口自动吸入",
+   "ok": true,
+   "detail": "loading"
+  },
+  {
+   "name": "进入读取状态",
+   "ok": true
+  },
+  {
+   "name": "电视显示对应游戏",
+   "ok": true
+  },
+  {
+   "name": "成就：第一次插入光盘",
+   "ok": true
+  },
+  {
+   "name": "按 ✕ 从光盘启动",
+   "ok": true
+  },
+  {
+   "name": "运行中弹出先提示",
+   "ok": true
+  },
+  {
+   "name": "提示时游戏仍在",
+   "ok": true
+  },
+  {
+   "name": "确认后退出并弹盘",
+   "ok": true,
+   "detail": "disc"
+  },
+  {
+   "name": "光盘回到盒中并归位",
+   "ok": true
+  },
+  {
+   "name": "空光驱弹出有提示",
+   "ok": true
+  },
+  {
+   "name": "无脚本错误",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "name": "无外部网络请求",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "name": "无缺失文件",
+   "ok": true,
+   "detail": []
+  }
+ ]
+}

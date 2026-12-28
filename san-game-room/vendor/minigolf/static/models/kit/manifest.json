@@ -1,0 +1,2715 @@
+{
+  "version": "2.0.0",
+  "theme": "country_club_arcade",
+  "trimSheet": {
+    "diffuse": "textures/trim_country_club_diff.webp",
+    "normal": "textures/trim_country_club_norm.webp",
+    "roughness": "textures/trim_country_club_rough.webp"
+  },
+  "gridSize": 6.0,
+  "turfWidth": 5.2,
+  "railGirth": 0.4,
+  "railHeight": 0.6,
+  "floorSlabDepth": 0.5,
+  "cupRadius": 0.28,
+  "pieces": {
+    "tee_box_6x6": {
+      "id": "tee_box_6x6",
+      "name": "Arcade Tee Box (6x6)",
+      "category": "foundations",
+      "glbPath": "models/kit/tee_box_6x6.glb",
+      "dimensions": [
+        6.0,
+        0.6,
+        6.0
+      ],
+      "turfWidth": 5.2,
+      "railHeight": 0.6,
+      "hasDynamicWalls": true,
+      "sockets": [
+        {
+          "id": "LOC_Socket_Out",
+          "position": [
+            0,
+            0,
+            -3.0
+          ],
+          "normal": [
+            0,
+            0,
+            -1
+          ],
+          "type": "track_arcade_6m",
+          "elevation": 0.0
+        }
+      ],
+      "tags": [
+        "start",
+        "tee",
+        "foundation"
+      ]
+    },
+    "straight_6m": {
+      "id": "straight_6m",
+      "name": "Straight Fairway (6m)",
+      "category": "straights",
+      "glbPath": "models/kit/straight_6m.glb",
+      "dimensions": [
+        6.0,
+        0.6,
+        6.0
+      ],
+      "turfWidth": 5.2,
+      "railHeight": 0.6,
+      "hasDynamicWalls": true,
+      "sockets": [
+        {
+          "id": "LOC_Socket_In",
+          "position": [
+            0,
+            0,
+            3.0
+          ],
+          "normal": [
+            0,
+            0,
+            1
+          ],
+          "type": "track_arcade_6m",
+          "elevation": 0.0
+        },
+        {
+          "id": "LOC_Socket_Out",
+          "position": [
+            0,
+            0,
+            -3.0
+          ],
+          "normal": [
+            0,
+            0,
+            -1
+          ],
+          "type": "track_arcade_6m",
+          "elevation": 0.0
+        }
+      ],
+      "tags": [
+        "fairway",
+        "straight"
+      ]
+    },
+    "green_cup_standard_6x6": {
+      "id": "green_cup_standard_6x6",
+      "name": "Arcade Green Cup (6x6)",
+      "category": "foundations",
+      "glbPath": "models/kit/green_cup_standard_6x6.glb",
+      "dimensions": [
+        6.0,
+        0.6,
+        6.0
+      ],
+      "turfWidth": 5.2,
+      "railHeight": 0.6,
+      "hasDynamicWalls": true,
+      "sockets": [
+        {
+          "id": "LOC_Socket_In",
+          "position": [
+            0,
+            0,
+            3.0
+          ],
+          "normal": [
+            0,
+            0,
+            1
+          ],
+          "type": "track_arcade_6m",
+          "elevation": 0.0
+        }
+      ],
+      "tags": [
+        "cup",
+        "green",
+        "terminal",
+        "goal"
+      ]
+    },
+    "green_cup_funnel_6x6": {
+      "id": "green_cup_funnel_6x6",
+      "name": "Vortex Funnel Cup (6x6)",
+      "category": "foundations",
+      "glbPath": "models/kit/green_cup_funnel_6x6.glb",
+      "dimensions": [
+        6.0,
+        0.6,
+        6.0
+      ],
+      "turfWidth": 5.2,
+      "railHeight": 0.6,
+      "hasDynamicWalls": true,
+      "sockets": [
+        {
+          "id": "LOC_Socket_In",
+          "position": [
+            0,
+            0,
+            3.0
+          ],
+          "normal": [
+            0,
+            0,
+            1
+          ],
+          "type": "track_arcade_6m",
+          "elevation": 0.0
+        }
+      ],
+      "tags": [
+        "cup",
+        "funnel",
+        "terminal",
+        "goal"
+      ]
+    },
+    "turn_15deg_crisp": {
+      "id": "turn_15deg_crisp",
+      "name": "Crisp Turn (15\u00b0)",
+      "category": "turns",
+      "glbPath": "models/kit/turn_15deg_crisp.glb",
+      "dimensions": [
+        6.0,
+        0.6,
+        6.0
+      ],
+      "turfWidth": 5.2,
+      "railHeight": 0.6,
+      "hasDynamicWalls": true,
+      "sockets": [
+        {
+          "id": "LOC_Socket_In",
+          "position": [
+            0,
+            0,
+            3.0
+          ],
+          "normal": [
+            0,
+            0,
+            1
+          ],
+          "type": "track_arcade_6m",
+          "elevation": 0.0
+        },
+        {
+          "id": "LOC_Socket_Out",
+          "position": [
+            0.20444504226559013,
+            0,
+            1.4470857293848756
+          ],
+          "normal": [
+            0.25881904510252074,
+            0,
+            -0.9659258262890683
+          ],
+          "type": "track_arcade_6m",
+          "elevation": 0.0
+        }
+      ],
+      "tags": [
+        "turn",
+        "crisp",
+        "15deg"
+      ]
+    },
+    "turn_15deg_rounded": {
+      "id": "turn_15deg_rounded",
+      "name": "Rounded Turn (15\u00b0)",
+      "category": "turns",
+      "glbPath": "models/kit/turn_15deg_rounded.glb",
+      "dimensions": [
+        6.0,
+        0.6,
+        6.0
+      ],
+      "turfWidth": 5.2,
+      "railHeight": 0.6,
+      "hasDynamicWalls": true,
+      "sockets": [
+        {
+          "id": "LOC_Socket_In",
+          "position": [
+            0,
+            0,
+            3.0
+          ],
+          "normal": [
+            0,
+            0,
+            1
+          ],
+          "type": "track_arcade_6m",
+          "elevation": 0.0
+        },
+        {
+          "id": "LOC_Socket_Out",
+          "position": [
+            0.20444504226559013,
+            0,
+            1.4470857293848756
+          ],
+          "normal": [
+            0.25881904510252074,
+            0,
+            -0.9659258262890683
+          ],
+          "type": "track_arcade_6m",
+          "elevation": 0.0
+        }
+      ],
+      "tags": [
+        "turn",
+        "rounded",
+        "15deg"
+      ]
+    },
+    "turn_30deg_crisp": {
+      "id": "turn_30deg_crisp",
+      "name": "Crisp Turn (30\u00b0)",
+      "category": "turns",
+      "glbPath": "models/kit/turn_30deg_crisp.glb",
+      "dimensions": [
+        6.0,
+        0.6,
+        6.0
+      ],
+      "turfWidth": 5.2,
+      "railHeight": 0.6,
+      "hasDynamicWalls": true,
+      "sockets": [
+        {
+          "id": "LOC_Socket_In",
+          "position": [
+            0,
+            0,
+            3.0
+          ],
+          "normal": [
+            0,
+            0,
+            1
+          ],
+          "type": "track_arcade_6m",
+          "elevation": 0.0
+        },
+        {
+          "id": "LOC_Socket_Out",
+          "position": [
+            0.8038475772933678,
+            0,
+            4.440892098500626e-16
+          ],
+          "normal": [
+            0.49999999999999994,
+            0,
+            -0.8660254037844387
+          ],
+          "type": "track_arcade_6m",
+          "elevation": 0.0
+        }
+      ],
+      "tags": [
+        "turn",
+        "crisp",
+        "30deg"
+      ]
+    },
+    "turn_30deg_rounded": {
+      "id": "turn_30deg_rounded",
+      "name": "Rounded Turn (30\u00b0)",
+      "category": "turns",
+      "glbPath": "models/kit/turn_30deg_rounded.glb",
+      "dimensions": [
+        6.0,
+        0.6,
+        6.0
+      ],
+      "turfWidth": 5.2,
+      "railHeight": 0.6,
+      "hasDynamicWalls": true,
+      "sockets": [
+        {
+          "id": "LOC_Socket_In",
+          "position": [
+            0,
+            0,
+            3.0
+          ],
+          "normal": [
+            0,
+            0,
+            1
+          ],
+          "type": "track_arcade_6m",
+          "elevation": 0.0
+        },
+        {
+          "id": "LOC_Socket_Out",
+          "position": [
+            0.8038475772933678,
+            0,
+            4.440892098500626e-16
+          ],
+          "normal": [
+            0.49999999999999994,
+            0,
+            -0.8660254037844387
+          ],
+          "type": "track_arcade_6m",
+          "elevation": 0.0
+        }
+      ],
+      "tags": [
+        "turn",
+        "rounded",
+        "30deg"
+      ]
+    },
+    "turn_45deg_crisp": {
+      "id": "turn_45deg_crisp",
+      "name": "Crisp Turn (45\u00b0)",
+      "category": "turns",
+      "glbPath": "models/kit/turn_45deg_crisp.glb",
+      "dimensions": [
+        6.0,
+        0.6,
+        6.0
+      ],
+      "turfWidth": 5.2,
+      "railHeight": 0.6,
+      "hasDynamicWalls": true,
+      "sockets": [
+        {
+          "id": "LOC_Socket_In",
+          "position": [
+            0,
+            0,
+            3.0
+          ],
+          "normal": [
+            0,
+            0,
+            1
+          ],
+          "type": "track_arcade_6m",
+          "elevation": 0.0
+        },
+        {
+          "id": "LOC_Socket_Out",
+          "position": [
+            1.7573593128807146,
+            0,
+            -1.2426406871192848
+          ],
+          "normal": [
+            0.7071067811865475,
+            0,
+            -0.7071067811865476
+          ],
+          "type": "track_arcade_6m",
+          "elevation": 0.0
+        }
+      ],
+      "tags": [
+        "turn",
+        "crisp",
+        "45deg"
+      ]
+    },
+    "turn_45deg_rounded": {
+      "id": "turn_45deg_rounded",
+      "name": "Rounded Turn (45\u00b0)",
+      "category": "turns",
+      "glbPath": "models/kit/turn_45deg_rounded.glb",
+      "dimensions": [
+        6.0,
+        0.6,
+        6.0
+      ],
+      "turfWidth": 5.2,
+      "railHeight": 0.6,
+      "hasDynamicWalls": true,
+      "sockets": [
+        {
+          "id": "LOC_Socket_In",
+          "position": [
+            0,
+            0,
+            3.0
+          ],
+          "normal": [
+            0,
+            0,
+            1
+          ],
+          "type": "track_arcade_6m",
+          "elevation": 0.0
+        },
+        {
+          "id": "LOC_Socket_Out",
+          "position": [
+            1.7573593128807146,
+            0,
+            -1.2426406871192848
+          ],
+          "normal": [
+            0.7071067811865475,
+            0,
+            -0.7071067811865476
+          ],
+          "type": "track_arcade_6m",
+          "elevation": 0.0
+        }
+      ],
+      "tags": [
+        "turn",
+        "rounded",
+        "45deg"
+      ]
+    },
+    "turn_60deg_crisp": {
+      "id": "turn_60deg_crisp",
+      "name": "Crisp Turn (60\u00b0)",
+      "category": "turns",
+      "glbPath": "models/kit/turn_60deg_crisp.glb",
+      "dimensions": [
+        6.0,
+        0.6,
+        6.0
+      ],
+      "turfWidth": 5.2,
+      "railHeight": 0.6,
+      "hasDynamicWalls": true,
+      "sockets": [
+        {
+          "id": "LOC_Socket_In",
+          "position": [
+            0,
+            0,
+            3.0
+          ],
+          "normal": [
+            0,
+            0,
+            1
+          ],
+          "type": "track_arcade_6m",
+          "elevation": 0.0
+        },
+        {
+          "id": "LOC_Socket_Out",
+          "position": [
+            2.999999999999999,
+            0,
+            -2.196152422706632
+          ],
+          "normal": [
+            0.8660254037844386,
+            0,
+            -0.5000000000000001
+          ],
+          "type": "track_arcade_6m",
+          "elevation": 0.0
+        }
+      ],
+      "tags": [
+        "turn",
+        "crisp",
+        "60deg"
+      ]
+    },
+    "turn_60deg_rounded": {
+      "id": "turn_60deg_rounded",
+      "name": "Rounded Turn (60\u00b0)",
+      "category": "turns",
+      "glbPath": "models/kit/turn_60deg_rounded.glb",
+      "dimensions": [
+        6.0,
+        0.6,
+        6.0
+      ],
+      "turfWidth": 5.2,
+      "railHeight": 0.6,
+      "hasDynamicWalls": true,
+      "sockets": [
+        {
+          "id": "LOC_Socket_In",
+          "position": [
+            0,
+            0,
+            3.0
+          ],
+          "normal": [
+            0,
+            0,
+            1
+          ],
+          "type": "track_arcade_6m",
+          "elevation": 0.0
+        },
+        {
+          "id": "LOC_Socket_Out",
+          "position": [
+            2.999999999999999,
+            0,
+            -2.196152422706632
+          ],
+          "normal": [
+            0.8660254037844386,
+            0,
+            -0.5000000000000001
+          ],
+          "type": "track_arcade_6m",
+          "elevation": 0.0
+        }
+      ],
+      "tags": [
+        "turn",
+        "rounded",
+        "60deg"
+      ]
+    },
+    "turn_75deg_crisp": {
+      "id": "turn_75deg_crisp",
+      "name": "Crisp Turn (75\u00b0)",
+      "category": "turns",
+      "glbPath": "models/kit/turn_75deg_crisp.glb",
+      "dimensions": [
+        7.447085729384876,
+        0.6,
+        6.0
+      ],
+      "turfWidth": 5.2,
+      "railHeight": 0.6,
+      "hasDynamicWalls": true,
+      "sockets": [
+        {
+          "id": "LOC_Socket_In",
+          "position": [
+            0,
+            0,
+            3.0
+          ],
+          "normal": [
+            0,
+            0,
+            1
+          ],
+          "type": "track_arcade_6m",
+          "elevation": 0.0
+        },
+        {
+          "id": "LOC_Socket_Out",
+          "position": [
+            4.447085729384876,
+            0,
+            -2.79555495773441
+          ],
+          "normal": [
+            0.9659258262890683,
+            0,
+            -0.25881904510252074
+          ],
+          "type": "track_arcade_6m",
+          "elevation": 0.0
+        }
+      ],
+      "tags": [
+        "turn",
+        "crisp",
+        "75deg"
+      ]
+    },
+    "turn_75deg_rounded": {
+      "id": "turn_75deg_rounded",
+      "name": "Rounded Turn (75\u00b0)",
+      "category": "turns",
+      "glbPath": "models/kit/turn_75deg_rounded.glb",
+      "dimensions": [
+        7.447085729384876,
+        0.6,
+        6.0
+      ],
+      "turfWidth": 5.2,
+      "railHeight": 0.6,
+      "hasDynamicWalls": true,
+      "sockets": [
+        {
+          "id": "LOC_Socket_In",
+          "position": [
+            0,
+            0,
+            3.0
+          ],
+          "normal": [
+            0,
+            0,
+            1
+          ],
+          "type": "track_arcade_6m",
+          "elevation": 0.0
+        },
+        {
+          "id": "LOC_Socket_Out",
+          "position": [
+            4.447085729384876,
+            0,
+            -2.79555495773441
+          ],
+          "normal": [
+            0.9659258262890683,
+            0,
+            -0.25881904510252074
+          ],
+          "type": "track_arcade_6m",
+          "elevation": 0.0
+        }
+      ],
+      "tags": [
+        "turn",
+        "rounded",
+        "75deg"
+      ]
+    },
+    "turn_90deg_crisp": {
+      "id": "turn_90deg_crisp",
+      "name": "Crisp Turn (90\u00b0)",
+      "category": "turns",
+      "glbPath": "models/kit/turn_90deg_crisp.glb",
+      "dimensions": [
+        9.0,
+        0.6,
+        6.0
+      ],
+      "turfWidth": 5.2,
+      "railHeight": 0.6,
+      "hasDynamicWalls": true,
+      "sockets": [
+        {
+          "id": "LOC_Socket_In",
+          "position": [
+            0,
+            0,
+            3.0
+          ],
+          "normal": [
+            0,
+            0,
+            1
+          ],
+          "type": "track_arcade_6m",
+          "elevation": 0.0
+        },
+        {
+          "id": "LOC_Socket_Out",
+          "position": [
+            5.999999999999999,
+            0,
+            -3.0
+          ],
+          "normal": [
+            1.0,
+            0,
+            -6.123233995736766e-17
+          ],
+          "type": "track_arcade_6m",
+          "elevation": 0.0
+        }
+      ],
+      "tags": [
+        "turn",
+        "crisp",
+        "90deg"
+      ]
+    },
+    "turn_90deg_rounded": {
+      "id": "turn_90deg_rounded",
+      "name": "Rounded Turn (90\u00b0)",
+      "category": "turns",
+      "glbPath": "models/kit/turn_90deg_rounded.glb",
+      "dimensions": [
+        9.0,
+        0.6,
+        6.0
+      ],
+      "turfWidth": 5.2,
+      "railHeight": 0.6,
+      "hasDynamicWalls": true,
+      "sockets": [
+        {
+          "id": "LOC_Socket_In",
+          "position": [
+            0,
+            0,
+            3.0
+          ],
+          "normal": [
+            0,
+            0,
+            1
+          ],
+          "type": "track_arcade_6m",
+          "elevation": 0.0
+        },
+        {
+          "id": "LOC_Socket_Out",
+          "position": [
+            5.999999999999999,
+            0,
+            -3.0
+          ],
+          "normal": [
+            1.0,
+            0,
+            -6.123233995736766e-17
+          ],
+          "type": "track_arcade_6m",
+          "elevation": 0.0
+        }
+      ],
+      "tags": [
+        "turn",
+        "rounded",
+        "90deg"
+      ]
+    },
+    "turn_banked_90deg_6x6": {
+      "id": "turn_banked_90deg_6x6",
+      "name": "Banked 90\u00b0 Wall Curve (6x6)",
+      "category": "turns",
+      "glbPath": "models/kit/turn_banked_90deg_6x6.glb",
+      "dimensions": [
+        9.0,
+        1.2,
+        6.0
+      ],
+      "turfWidth": 5.2,
+      "railHeight": 1.2,
+      "hasDynamicWalls": true,
+      "sockets": [
+        {
+          "id": "LOC_Socket_In",
+          "position": [
+            0,
+            0,
+            3.0
+          ],
+          "normal": [
+            0,
+            0,
+            1
+          ],
+          "type": "track_arcade_6m",
+          "elevation": 0.0
+        },
+        {
+          "id": "LOC_Socket_Out",
+          "position": [
+            6.0,
+            0,
+            -3.0
+          ],
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "type": "track_arcade_6m",
+          "elevation": 0.0
+        }
+      ],
+      "tags": [
+        "turn",
+        "banked",
+        "90deg"
+      ]
+    },
+    "ramp_up_15deg_6x6": {
+      "id": "ramp_up_15deg_6x6",
+      "name": "Ramp 15\u00b0 (6x6)",
+      "category": "elevation",
+      "glbPath": "models/kit/ramp_up_15deg_6x6.glb",
+      "dimensions": [
+        6.0,
+        2.1,
+        6.0
+      ],
+      "turfWidth": 5.2,
+      "railHeight": 0.6,
+      "hasDynamicWalls": true,
+      "sockets": [
+        {
+          "id": "LOC_Socket_In",
+          "position": [
+            0,
+            0.0,
+            3.0
+          ],
+          "normal": [
+            0,
+            0,
+            1
+          ],
+          "type": "track_arcade_6m",
+          "elevation": 0.0
+        },
+        {
+          "id": "LOC_Socket_Out",
+          "position": [
+            0,
+            1.5,
+            -3.0
+          ],
+          "normal": [
+            0,
+            0,
+            -1
+          ],
+          "type": "track_arcade_6m",
+          "elevation": 1.5
+        }
+      ],
+      "tags": [
+        "elevation",
+        "ramp",
+        "15deg"
+      ]
+    },
+    "ramp_down_15deg_6x6": {
+      "id": "ramp_down_15deg_6x6",
+      "name": "Ramp -15\u00b0 (6x6)",
+      "category": "elevation",
+      "glbPath": "models/kit/ramp_down_15deg_6x6.glb",
+      "dimensions": [
+        6.0,
+        2.1,
+        6.0
+      ],
+      "turfWidth": 5.2,
+      "railHeight": 0.6,
+      "hasDynamicWalls": true,
+      "sockets": [
+        {
+          "id": "LOC_Socket_In",
+          "position": [
+            0,
+            1.5,
+            3.0
+          ],
+          "normal": [
+            0,
+            0,
+            1
+          ],
+          "type": "track_arcade_6m",
+          "elevation": 1.5
+        },
+        {
+          "id": "LOC_Socket_Out",
+          "position": [
+            0,
+            0.0,
+            -3.0
+          ],
+          "normal": [
+            0,
+            0,
+            -1
+          ],
+          "type": "track_arcade_6m",
+          "elevation": 0.0
+        }
+      ],
+      "tags": [
+        "elevation",
+        "ramp",
+        "-15deg"
+      ]
+    },
+    "ramp_up_30deg_6x6": {
+      "id": "ramp_up_30deg_6x6",
+      "name": "Ramp 30\u00b0 (6x6)",
+      "category": "elevation",
+      "glbPath": "models/kit/ramp_up_30deg_6x6.glb",
+      "dimensions": [
+        6.0,
+        3.6,
+        6.0
+      ],
+      "turfWidth": 5.2,
+      "railHeight": 0.6,
+      "hasDynamicWalls": true,
+      "sockets": [
+        {
+          "id": "LOC_Socket_In",
+          "position": [
+            0,
+            0.0,
+            3.0
+          ],
+          "normal": [
+            0,
+            0,
+            1
+          ],
+          "type": "track_arcade_6m",
+          "elevation": 0.0
+        },
+        {
+          "id": "LOC_Socket_Out",
+          "position": [
+            0,
+            3.0,
+            -3.0
+          ],
+          "normal": [
+            0,
+            0,
+            -1
+          ],
+          "type": "track_arcade_6m",
+          "elevation": 3.0
+        }
+      ],
+      "tags": [
+        "elevation",
+        "ramp",
+        "30deg"
+      ]
+    },
+    "ramp_down_30deg_6x6": {
+      "id": "ramp_down_30deg_6x6",
+      "name": "Ramp -30\u00b0 (6x6)",
+      "category": "elevation",
+      "glbPath": "models/kit/ramp_down_30deg_6x6.glb",
+      "dimensions": [
+        6.0,
+        3.6,
+        6.0
+      ],
+      "turfWidth": 5.2,
+      "railHeight": 0.6,
+      "hasDynamicWalls": true,
+      "sockets": [
+        {
+          "id": "LOC_Socket_In",
+          "position": [
+            0,
+            3.0,
+            3.0
+          ],
+          "normal": [
+            0,
+            0,
+            1
+          ],
+          "type": "track_arcade_6m",
+          "elevation": 3.0
+        },
+        {
+          "id": "LOC_Socket_Out",
+          "position": [
+            0,
+            0.0,
+            -3.0
+          ],
+          "normal": [
+            0,
+            0,
+            -1
+          ],
+          "type": "track_arcade_6m",
+          "elevation": 0.0
+        }
+      ],
+      "tags": [
+        "elevation",
+        "ramp",
+        "-30deg"
+      ]
+    },
+    "bridge_overpass_6x12": {
+      "id": "bridge_overpass_6x12",
+      "name": "Overpass Bridge (6x12)",
+      "category": "elevation",
+      "glbPath": "models/kit/bridge_overpass_6x12.glb",
+      "dimensions": [
+        6.0,
+        3.6,
+        12.0
+      ],
+      "turfWidth": 5.2,
+      "railHeight": 0.6,
+      "hasDynamicWalls": true,
+      "sockets": [
+        {
+          "id": "LOC_Socket_In",
+          "position": [
+            0,
+            3.0,
+            6.0
+          ],
+          "normal": [
+            0,
+            0,
+            1
+          ],
+          "type": "track_arcade_6m",
+          "elevation": 3.0
+        },
+        {
+          "id": "LOC_Socket_Out",
+          "position": [
+            0,
+            3.0,
+            -6.0
+          ],
+          "normal": [
+            0,
+            0,
+            -1
+          ],
+          "type": "track_arcade_6m",
+          "elevation": 3.0
+        }
+      ],
+      "tags": [
+        "elevation",
+        "bridge",
+        "overpass"
+      ]
+    },
+    "obstacle_windmill_6x12": {
+      "id": "obstacle_windmill_6x12",
+      "name": "Windmill Gate (6x12)",
+      "category": "obstacles",
+      "propRole": "playable",
+      "glbPath": "models/kit/obstacle_windmill_6x12.glb",
+      "dimensions": [
+        6.0,
+        3.8,
+        12.0
+      ],
+      "turfWidth": 5.2,
+      "railHeight": 0.6,
+      "hasDynamicWalls": true,
+      "sockets": [
+        {
+          "id": "LOC_Socket_In",
+          "position": [
+            0,
+            0,
+            6.0
+          ],
+          "normal": [
+            0,
+            0,
+            1
+          ],
+          "type": "track_arcade_6m",
+          "elevation": 0.0
+        },
+        {
+          "id": "LOC_Socket_Out",
+          "position": [
+            0,
+            0,
+            -6.0
+          ],
+          "normal": [
+            0,
+            0,
+            -1
+          ],
+          "type": "track_arcade_6m",
+          "elevation": 0.0
+        }
+      ],
+      "tags": [
+        "obstacle",
+        "windmill"
+      ]
+    },
+    "hazard_sand_trap_6x6": {
+      "id": "hazard_sand_trap_6x6",
+      "name": "Bunker Sand Trap (6x6)",
+      "category": "hazards",
+      "propRole": "playable",
+      "glbPath": "models/kit/hazard_sand_trap_6x6.glb",
+      "dimensions": [
+        6.0,
+        0.6,
+        6.0
+      ],
+      "turfWidth": 5.2,
+      "railHeight": 0.6,
+      "hasDynamicWalls": true,
+      "sockets": [
+        {
+          "id": "LOC_Socket_In",
+          "position": [
+            0,
+            0,
+            3.0
+          ],
+          "normal": [
+            0,
+            0,
+            1
+          ],
+          "type": "track_arcade_6m",
+          "elevation": 0.0
+        },
+        {
+          "id": "LOC_Socket_Out",
+          "position": [
+            0,
+            0,
+            -3.0
+          ],
+          "normal": [
+            0,
+            0,
+            -1
+          ],
+          "type": "track_arcade_6m",
+          "elevation": 0.0
+        }
+      ],
+      "tags": [
+        "hazard",
+        "sand"
+      ]
+    },
+    "hazard_water_channel_6x6": {
+      "id": "hazard_water_channel_6x6",
+      "name": "Water Hazard Channel (6x6)",
+      "category": "hazards",
+      "propRole": "playable",
+      "glbPath": "models/kit/hazard_water_channel_6x6.glb",
+      "dimensions": [
+        6.0,
+        0.6,
+        6.0
+      ],
+      "turfWidth": 5.2,
+      "railHeight": 0.6,
+      "hasDynamicWalls": true,
+      "sockets": [
+        {
+          "id": "LOC_Socket_In",
+          "position": [
+            0,
+            0,
+            3.0
+          ],
+          "normal": [
+            0,
+            0,
+            1
+          ],
+          "type": "track_arcade_6m",
+          "elevation": 0.0
+        },
+        {
+          "id": "LOC_Socket_Out",
+          "position": [
+            0,
+            0,
+            -3.0
+          ],
+          "normal": [
+            0,
+            0,
+            -1
+          ],
+          "type": "track_arcade_6m",
+          "elevation": 0.0
+        }
+      ],
+      "tags": [
+        "hazard",
+        "water"
+      ]
+    },
+    "hazard_booster_strip_6x3": {
+      "id": "hazard_booster_strip_6x3",
+      "name": "Arcade Booster Strip (6x3)",
+      "category": "hazards",
+      "propRole": "playable",
+      "glbPath": "models/kit/hazard_booster_strip_6x3.glb",
+      "dimensions": [
+        6.0,
+        0.6,
+        3.0
+      ],
+      "turfWidth": 5.2,
+      "railHeight": 0.6,
+      "hasDynamicWalls": true,
+      "sockets": [
+        {
+          "id": "LOC_Socket_In",
+          "position": [
+            0,
+            0,
+            1.5
+          ],
+          "normal": [
+            0,
+            0,
+            1
+          ],
+          "type": "track_arcade_6m",
+          "elevation": 0.0
+        },
+        {
+          "id": "LOC_Socket_Out",
+          "position": [
+            0,
+            0,
+            -1.5
+          ],
+          "normal": [
+            0,
+            0,
+            -1
+          ],
+          "type": "track_arcade_6m",
+          "elevation": 0.0
+        }
+      ],
+      "tags": [
+        "hazard",
+        "booster"
+      ]
+    },
+    "prop_bumper_mushroom": {
+      "id": "prop_bumper_mushroom",
+      "name": "Prop Bumper Mushroom",
+      "category": "props",
+      "propRole": "playable",
+      "glbPath": "models/kit/prop_bumper_mushroom.glb",
+      "dimensions": [
+        0.8,
+        0.6,
+        0.8
+      ],
+      "turfWidth": 0,
+      "railHeight": 0,
+      "hasDynamicWalls": false,
+      "sockets": [],
+      "tags": [
+        "prop",
+        "bumper"
+      ]
+    },
+    "prop_bumper_wedge": {
+      "id": "prop_bumper_wedge",
+      "name": "Prop Bumper Wedge",
+      "category": "props",
+      "propRole": "playable",
+      "glbPath": "models/kit/prop_bumper_wedge.glb",
+      "dimensions": [
+        0.7,
+        0.5,
+        0.7
+      ],
+      "turfWidth": 0,
+      "railHeight": 0,
+      "hasDynamicWalls": false,
+      "sockets": [],
+      "tags": [
+        "prop",
+        "bumper"
+      ]
+    },
+    "prop_spinner_paddle": {
+      "id": "prop_spinner_paddle",
+      "name": "Prop Spinner Paddle",
+      "category": "props",
+      "propRole": "playable",
+      "glbPath": "models/kit/prop_spinner_paddle.glb",
+      "dimensions": [
+        1.0,
+        0.9,
+        1.0
+      ],
+      "turfWidth": 0,
+      "railHeight": 0,
+      "hasDynamicWalls": false,
+      "sockets": [],
+      "tags": [
+        "prop",
+        "spinner"
+      ]
+    },
+    "prop_tree_oak": {
+      "id": "prop_tree_oak",
+      "name": "Prop Tree Oak",
+      "category": "props",
+      "propRole": "decorative",
+      "glbPath": "models/kit/prop_tree_oak.glb",
+      "dimensions": [
+        1.6,
+        4.2,
+        1.6
+      ],
+      "turfWidth": 0,
+      "railHeight": 0,
+      "hasDynamicWalls": false,
+      "sockets": [],
+      "tags": [
+        "prop",
+        "nature"
+      ]
+    },
+    "prop_rock_mossy": {
+      "id": "prop_rock_mossy",
+      "name": "Prop Rock Mossy",
+      "category": "props",
+      "propRole": "decorative",
+      "glbPath": "models/kit/prop_rock_mossy.glb",
+      "dimensions": [
+        1.4,
+        1.1,
+        1.4
+      ],
+      "turfWidth": 0,
+      "railHeight": 0,
+      "hasDynamicWalls": false,
+      "sockets": [],
+      "tags": [
+        "prop",
+        "nature"
+      ]
+    },
+    "prop_lantern_post": {
+      "id": "prop_lantern_post",
+      "name": "Prop Lantern Post",
+      "category": "props",
+      "propRole": "decorative",
+      "glbPath": "models/kit/prop_lantern_post.glb",
+      "dimensions": [
+        0.4,
+        2.6,
+        0.4
+      ],
+      "turfWidth": 0,
+      "railHeight": 0,
+      "hasDynamicWalls": false,
+      "sockets": [],
+      "tags": [
+        "prop",
+        "light"
+      ]
+    },
+    "carnival_tee_6x6": {
+      "id": "carnival_tee_6x6",
+      "name": "Carnival Tee Box (6x6)",
+      "category": "foundations",
+      "theme": "carnival_park",
+      "preserveMaterials": true,
+      "glbPath": "models/kit/carnival_tee_6x6.glb",
+      "dimensions": [
+        6.0,
+        0.6,
+        6.0
+      ],
+      "turfWidth": 5.2,
+      "railHeight": 0.6,
+      "hasDynamicWalls": true,
+      "sockets": [
+        {
+          "id": "LOC_Socket_Out",
+          "position": [
+            0,
+            0,
+            -3.0
+          ],
+          "normal": [
+            0,
+            0,
+            -1
+          ],
+          "type": "track_arcade_6m",
+          "elevation": 0.0
+        }
+      ],
+      "tags": [
+        "start",
+        "tee",
+        "carnival",
+        "foundation"
+      ]
+    },
+    "carnival_straight_6m": {
+      "id": "carnival_straight_6m",
+      "name": "Carnival Straight (6m)",
+      "category": "straights",
+      "theme": "carnival_park",
+      "preserveMaterials": true,
+      "glbPath": "models/kit/carnival_straight_6m.glb",
+      "dimensions": [
+        6.0,
+        0.6,
+        6.0
+      ],
+      "turfWidth": 5.2,
+      "railHeight": 0.6,
+      "hasDynamicWalls": true,
+      "sockets": [
+        {
+          "id": "LOC_Socket_In",
+          "position": [
+            0,
+            0,
+            3.0
+          ],
+          "normal": [
+            0,
+            0,
+            1
+          ],
+          "type": "track_arcade_6m",
+          "elevation": 0.0
+        },
+        {
+          "id": "LOC_Socket_Out",
+          "position": [
+            0,
+            0,
+            -3.0
+          ],
+          "normal": [
+            0,
+            0,
+            -1
+          ],
+          "type": "track_arcade_6m",
+          "elevation": 0.0
+        }
+      ],
+      "tags": [
+        "fairway",
+        "straight",
+        "carnival"
+      ]
+    },
+    "carnival_ramp_up_15deg_6x6": {
+      "id": "carnival_ramp_up_15deg_6x6",
+      "name": "Carnival Ramp Up 15deg (6x6)",
+      "category": "elevation",
+      "theme": "carnival_park",
+      "preserveMaterials": true,
+      "glbPath": "models/kit/carnival_ramp_up_15deg_6x6.glb",
+      "dimensions": [
+        6.0,
+        2.1,
+        6.0
+      ],
+      "turfWidth": 5.2,
+      "railHeight": 0.6,
+      "hasDynamicWalls": true,
+      "sockets": [
+        {
+          "id": "LOC_Socket_In",
+          "position": [
+            0,
+            0.0,
+            3.0
+          ],
+          "normal": [
+            0,
+            0,
+            1
+          ],
+          "type": "track_arcade_6m",
+          "elevation": 0.0
+        },
+        {
+          "id": "LOC_Socket_Out",
+          "position": [
+            0,
+            1.5,
+            -3.0
+          ],
+          "normal": [
+            0,
+            0,
+            -1
+          ],
+          "type": "track_arcade_6m",
+          "elevation": 1.5
+        }
+      ],
+      "tags": [
+        "elevation",
+        "ramp",
+        "carnival"
+      ]
+    },
+    "carnival_ramp_down_15deg_6x6": {
+      "id": "carnival_ramp_down_15deg_6x6",
+      "name": "Carnival Ramp Down 15deg (6x6)",
+      "category": "elevation",
+      "theme": "carnival_park",
+      "preserveMaterials": true,
+      "glbPath": "models/kit/carnival_ramp_down_15deg_6x6.glb",
+      "dimensions": [
+        6.0,
+        2.1,
+        6.0
+      ],
+      "turfWidth": 5.2,
+      "railHeight": 0.6,
+      "hasDynamicWalls": true,
+      "sockets": [
+        {
+          "id": "LOC_Socket_In",
+          "position": [
+            0,
+            1.5,
+            3.0
+          ],
+          "normal": [
+            0,
+            0,
+            1
+          ],
+          "type": "track_arcade_6m",
+          "elevation": 1.5
+        },
+        {
+          "id": "LOC_Socket_Out",
+          "position": [
+            0,
+            0.0,
+            -3.0
+          ],
+          "normal": [
+            0,
+            0,
+            -1
+          ],
+          "type": "track_arcade_6m",
+          "elevation": 0.0
+        }
+      ],
+      "tags": [
+        "elevation",
+        "ramp",
+        "carnival"
+      ]
+    },
+    "carnival_turn_15deg_rounded": {
+      "id": "carnival_turn_15deg_rounded",
+      "name": "Carnival Turn 15deg",
+      "category": "turns",
+      "theme": "carnival_park",
+      "preserveMaterials": true,
+      "glbPath": "models/kit/carnival_turn_15deg_rounded.glb",
+      "dimensions": [6.0, 0.6, 6.0],
+      "turfWidth": 5.2,
+      "railHeight": 0.6,
+      "hasDynamicWalls": true,
+      "sockets": [
+        {
+          "id": "LOC_Socket_In",
+          "position": [0, 0, 3.0],
+          "normal": [0, 0, 1],
+          "type": "track_arcade_6m",
+          "elevation": 0.0
+        },
+        {
+          "id": "LOC_Socket_Out",
+          "position": [0.20444504226559013, 0, 1.4470857293848756],
+          "normal": [0.25881904510252074, 0, -0.9659258262890683],
+          "type": "track_arcade_6m",
+          "elevation": 0.0
+        }
+      ],
+      "tags": ["turn", "15deg", "rounded", "carnival"]
+    },
+    "carnival_turn_30deg_rounded": {
+      "id": "carnival_turn_30deg_rounded",
+      "name": "Carnival Turn 30deg",
+      "category": "turns",
+      "theme": "carnival_park",
+      "preserveMaterials": true,
+      "glbPath": "models/kit/carnival_turn_30deg_rounded.glb",
+      "dimensions": [6.0, 0.6, 6.0],
+      "turfWidth": 5.2,
+      "railHeight": 0.6,
+      "hasDynamicWalls": true,
+      "sockets": [
+        {
+          "id": "LOC_Socket_In",
+          "position": [0, 0, 3.0],
+          "normal": [0, 0, 1],
+          "type": "track_arcade_6m",
+          "elevation": 0.0
+        },
+        {
+          "id": "LOC_Socket_Out",
+          "position": [0.8038475772933678, 0, 0.0],
+          "normal": [0.5, 0, -0.8660254037844387],
+          "type": "track_arcade_6m",
+          "elevation": 0.0
+        }
+      ],
+      "tags": ["turn", "30deg", "rounded", "carnival"]
+    },
+    "carnival_turn_45deg_rounded": {
+      "id": "carnival_turn_45deg_rounded",
+      "name": "Carnival Turn 45deg",
+      "category": "turns",
+      "theme": "carnival_park",
+      "preserveMaterials": true,
+      "glbPath": "models/kit/carnival_turn_45deg_rounded.glb",
+      "dimensions": [
+        6.0,
+        0.6,
+        6.0
+      ],
+      "turfWidth": 5.2,
+      "railHeight": 0.6,
+      "hasDynamicWalls": true,
+      "sockets": [
+        {
+          "id": "LOC_Socket_In",
+          "position": [
+            0,
+            0,
+            3.0
+          ],
+          "normal": [
+            0,
+            0,
+            1
+          ],
+          "type": "track_arcade_6m",
+          "elevation": 0.0
+        },
+        {
+          "id": "LOC_Socket_Out",
+          "position": [
+            1.7573593128807143,
+            0,
+            -1.2426406871192848
+          ],
+          "normal": [
+            0.7071067811865475,
+            0,
+            -0.7071067811865476
+          ],
+          "type": "track_arcade_6m",
+          "elevation": 0.0
+        }
+      ],
+      "tags": [
+        "turn",
+        "45deg",
+        "carnival"
+      ]
+    },
+    "carnival_turn_60deg_rounded": {
+      "id": "carnival_turn_60deg_rounded",
+      "name": "Carnival Turn 60deg",
+      "category": "turns",
+      "theme": "carnival_park",
+      "preserveMaterials": true,
+      "glbPath": "models/kit/carnival_turn_60deg_rounded.glb",
+      "dimensions": [6.0, 0.6, 6.0],
+      "turfWidth": 5.2,
+      "railHeight": 0.6,
+      "hasDynamicWalls": true,
+      "sockets": [
+        {
+          "id": "LOC_Socket_In",
+          "position": [0, 0, 3.0],
+          "normal": [0, 0, 1],
+          "type": "track_arcade_6m",
+          "elevation": 0.0
+        },
+        {
+          "id": "LOC_Socket_Out",
+          "position": [3.0, 0, -2.196152422706632],
+          "normal": [0.8660254037844386, 0, -0.5],
+          "type": "track_arcade_6m",
+          "elevation": 0.0
+        }
+      ],
+      "tags": ["turn", "60deg", "rounded", "carnival"]
+    },
+    "carnival_turn_75deg_rounded": {
+      "id": "carnival_turn_75deg_rounded",
+      "name": "Carnival Turn 75deg",
+      "category": "turns",
+      "theme": "carnival_park",
+      "preserveMaterials": true,
+      "glbPath": "models/kit/carnival_turn_75deg_rounded.glb",
+      "dimensions": [7.447085729384876, 0.6, 6.0],
+      "turfWidth": 5.2,
+      "railHeight": 0.6,
+      "hasDynamicWalls": true,
+      "sockets": [
+        {
+          "id": "LOC_Socket_In",
+          "position": [0, 0, 3.0],
+          "normal": [0, 0, 1],
+          "type": "track_arcade_6m",
+          "elevation": 0.0
+        },
+        {
+          "id": "LOC_Socket_Out",
+          "position": [4.447085729384876, 0, -2.79555495773441],
+          "normal": [0.9659258262890683, 0, -0.25881904510252074],
+          "type": "track_arcade_6m",
+          "elevation": 0.0
+        }
+      ],
+      "tags": ["turn", "75deg", "rounded", "carnival"]
+    },
+    "carnival_turn_90deg_rounded": {
+      "id": "carnival_turn_90deg_rounded",
+      "name": "Carnival Turn 90deg",
+      "category": "turns",
+      "theme": "carnival_park",
+      "preserveMaterials": true,
+      "glbPath": "models/kit/carnival_turn_90deg_rounded.glb",
+      "dimensions": [
+        9.0,
+        0.6,
+        6.0
+      ],
+      "turfWidth": 5.2,
+      "railHeight": 0.6,
+      "hasDynamicWalls": true,
+      "sockets": [
+        {
+          "id": "LOC_Socket_In",
+          "position": [
+            0,
+            0,
+            3.0
+          ],
+          "normal": [
+            0,
+            0,
+            1
+          ],
+          "type": "track_arcade_6m",
+          "elevation": 0.0
+        },
+        {
+          "id": "LOC_Socket_Out",
+          "position": [
+            6.0,
+            0,
+            -3.0
+          ],
+          "normal": [
+            1.0,
+            0,
+            0.0
+          ],
+          "type": "track_arcade_6m",
+          "elevation": 0.0
+        }
+      ],
+      "tags": [
+        "turn",
+        "90deg",
+        "carnival"
+      ]
+    },
+    "carnival_bridge_pond_6x12": {
+      "id": "carnival_bridge_pond_6x12",
+      "name": "Carnival Pond Bridge (6x12)",
+      "category": "elevation",
+      "theme": "carnival_park",
+      "preserveMaterials": true,
+      "glbPath": "models/kit/carnival_bridge_pond_6x12.glb",
+      "dimensions": [
+        11.2,
+        1.6,
+        12.0
+      ],
+      "turfWidth": 5.2,
+      "railHeight": 0.6,
+      "hasDynamicWalls": true,
+      "sockets": [
+        {
+          "id": "LOC_Socket_In",
+          "position": [
+            0,
+            0,
+            6.0
+          ],
+          "normal": [
+            0,
+            0,
+            1
+          ],
+          "type": "track_arcade_6m",
+          "elevation": 0.0
+        },
+        {
+          "id": "LOC_Socket_Out",
+          "position": [
+            0,
+            0,
+            -6.0
+          ],
+          "normal": [
+            0,
+            0,
+            -1
+          ],
+          "type": "track_arcade_6m",
+          "elevation": 0.0
+        }
+      ],
+      "tags": [
+        "bridge",
+        "pond",
+        "water",
+        "carnival"
+      ]
+    },
+    "carnival_green_cup_6x6": {
+      "id": "carnival_green_cup_6x6",
+      "name": "Carnival Green Cup (6x6)",
+      "category": "foundations",
+      "theme": "carnival_park",
+      "preserveMaterials": true,
+      "glbPath": "models/kit/carnival_green_cup_6x6.glb",
+      "dimensions": [
+        6.0,
+        0.7,
+        6.0
+      ],
+      "turfWidth": 5.2,
+      "railHeight": 0.6,
+      "hasDynamicWalls": true,
+      "sockets": [
+        {
+          "id": "LOC_Socket_In",
+          "position": [
+            0,
+            0,
+            3.0
+          ],
+          "normal": [
+            0,
+            0,
+            1
+          ],
+          "type": "track_arcade_6m",
+          "elevation": 0.0
+        }
+      ],
+      "tags": [
+        "cup",
+        "green",
+        "terminal",
+        "goal",
+        "carnival"
+      ]
+    },
+    "terrain_hill_knoll_6x6": {
+      "id": "terrain_hill_knoll_6x6",
+      "name": "Grassy Hill Knoll (6x6)",
+      "category": "terrain",
+      "propRole": "decorative",
+      "theme": "carnival_park",
+      "preserveMaterials": true,
+      "glbPath": "models/kit/terrain_hill_knoll_6x6.glb",
+      "dimensions": [
+        11.6,
+        1.2,
+        11.6
+      ],
+      "turfWidth": 0,
+      "railHeight": 0,
+      "hasDynamicWalls": false,
+      "sockets": [],
+      "tags": [
+        "terrain",
+        "hill",
+        "carnival"
+      ]
+    },
+    "terrain_pond_patch_6x6": {
+      "id": "terrain_pond_patch_6x6",
+      "name": "Stone Pond Patch (6x6)",
+      "category": "terrain",
+      "propRole": "decorative",
+      "theme": "carnival_park",
+      "preserveMaterials": true,
+      "glbPath": "models/kit/terrain_pond_patch_6x6.glb",
+      "dimensions": [
+        6.0,
+        0.4,
+        6.0
+      ],
+      "turfWidth": 0,
+      "railHeight": 0,
+      "hasDynamicWalls": false,
+      "sockets": [],
+      "tags": [
+        "terrain",
+        "pond",
+        "water",
+        "carnival"
+      ]
+    },
+    "prop_carnival_arch_6m": {
+      "id": "prop_carnival_arch_6m",
+      "name": "Carnival Archway",
+      "category": "props",
+      "propRole": "decorative",
+      "theme": "carnival_park",
+      "preserveMaterials": true,
+      "glbPath": "models/kit/prop_carnival_arch_6m.glb",
+      "dimensions": [
+        6.4,
+        5.2,
+        0.8
+      ],
+      "turfWidth": 0,
+      "railHeight": 0,
+      "hasDynamicWalls": false,
+      "sockets": [],
+      "tags": [
+        "prop",
+        "carnival",
+        "arch"
+      ]
+    },
+    "prop_bumper_peg_yellow": {
+      "id": "prop_bumper_peg_yellow",
+      "name": "Yellow Carnival Bumper",
+      "category": "props",
+      "propRole": "playable",
+      "theme": "carnival_park",
+      "preserveMaterials": true,
+      "glbPath": "models/kit/prop_bumper_peg_yellow.glb",
+      "dimensions": [
+        0.75,
+        0.8,
+        0.75
+      ],
+      "turfWidth": 0,
+      "railHeight": 0,
+      "hasDynamicWalls": false,
+      "sockets": [],
+      "tags": [
+        "prop",
+        "bumper",
+        "carnival"
+      ]
+    },
+    "prop_bumper_peg_blue": {
+      "id": "prop_bumper_peg_blue",
+      "name": "Blue Carnival Bumper",
+      "category": "props",
+      "propRole": "playable",
+      "theme": "carnival_park",
+      "preserveMaterials": true,
+      "glbPath": "models/kit/prop_bumper_peg_blue.glb",
+      "dimensions": [
+        0.75,
+        0.8,
+        0.75
+      ],
+      "turfWidth": 0,
+      "railHeight": 0,
+      "hasDynamicWalls": false,
+      "sockets": [],
+      "tags": [
+        "prop",
+        "bumper",
+        "carnival"
+      ]
+    },
+    "prop_boulder_faceted": {
+      "id": "prop_boulder_faceted",
+      "name": "Faceted Boulder",
+      "category": "props",
+      "propRole": "decorative",
+      "theme": "carnival_park",
+      "preserveMaterials": true,
+      "glbPath": "models/kit/prop_boulder_faceted.glb",
+      "dimensions": [
+        2.2,
+        1.5,
+        2.0
+      ],
+      "turfWidth": 0,
+      "railHeight": 0,
+      "hasDynamicWalls": false,
+      "sockets": [],
+      "tags": [
+        "prop",
+        "nature",
+        "rock"
+      ]
+    },
+    "prop_tree_puffy": {
+      "id": "prop_tree_puffy",
+      "name": "Puffy Cartoon Tree",
+      "category": "props",
+      "propRole": "decorative",
+      "theme": "carnival_park",
+      "preserveMaterials": true,
+      "glbPath": "models/kit/prop_tree_puffy.glb",
+      "dimensions": [
+        3.2,
+        4.7,
+        3.2
+      ],
+      "turfWidth": 0,
+      "railHeight": 0,
+      "hasDynamicWalls": false,
+      "sockets": [],
+      "tags": [
+        "prop",
+        "nature",
+        "tree"
+      ]
+    },
+    "prop_toadstool_pair": {
+      "id": "prop_toadstool_pair",
+      "name": "Red Toadstools",
+      "category": "props",
+      "propRole": "decorative",
+      "theme": "carnival_park",
+      "preserveMaterials": true,
+      "glbPath": "models/kit/prop_toadstool_pair.glb",
+      "dimensions": [
+        1.5,
+        0.9,
+        1.2
+      ],
+      "turfWidth": 0,
+      "railHeight": 0,
+      "hasDynamicWalls": false,
+      "sockets": [],
+      "tags": [
+        "prop",
+        "nature",
+        "mushroom"
+      ]
+    },
+    "prop_lantern_bunting": {
+      "id": "prop_lantern_bunting",
+      "name": "Lanterns & Bunting",
+      "category": "props",
+      "propRole": "decorative",
+      "theme": "carnival_park",
+      "preserveMaterials": true,
+      "glbPath": "models/kit/prop_lantern_bunting.glb",
+      "dimensions": [
+        5.2,
+        3.6,
+        1.1
+      ],
+      "turfWidth": 0,
+      "railHeight": 0,
+      "hasDynamicWalls": false,
+      "sockets": [],
+      "tags": [
+        "prop",
+        "carnival",
+        "decoration"
+      ]
+    },
+    "prop_grass_tuft": {
+      "id": "prop_grass_tuft",
+      "name": "Grass Tuft",
+      "category": "props",
+      "propRole": "decorative",
+      "theme": "carnival_park",
+      "preserveMaterials": true,
+      "glbPath": "models/kit/prop_grass_tuft.glb",
+      "dimensions": [
+        0.6,
+        0.55,
+        0.6
+      ],
+      "turfWidth": 0,
+      "railHeight": 0,
+      "hasDynamicWalls": false,
+      "sockets": [],
+      "tags": [
+        "prop",
+        "nature",
+        "foliage"
+      ]
+    },
+    "prop_wildflower_patch": {
+      "id": "prop_wildflower_patch",
+      "name": "Wildflower Patch",
+      "category": "props",
+      "propRole": "decorative",
+      "theme": "carnival_park",
+      "preserveMaterials": true,
+      "glbPath": "models/kit/prop_wildflower_patch.glb",
+      "dimensions": [
+        1.0,
+        0.2,
+        1.0
+      ],
+      "turfWidth": 0,
+      "railHeight": 0,
+      "hasDynamicWalls": false,
+      "sockets": [],
+      "tags": [
+        "prop",
+        "nature",
+        "foliage"
+      ]
+    },
+    "prop_fence_6m": {
+      "id": "prop_fence_6m",
+      "name": "Park Fence (6m)",
+      "category": "props",
+      "propRole": "decorative",
+      "theme": "carnival_park",
+      "preserveMaterials": true,
+      "glbPath": "models/kit/prop_fence_6m.glb",
+      "dimensions": [
+        6.0,
+        1.15,
+        0.35
+      ],
+      "turfWidth": 0,
+      "railHeight": 0,
+      "hasDynamicWalls": false,
+      "sockets": [],
+      "tags": [
+        "prop",
+        "park",
+        "fence"
+      ]
+    },
+    "carnival_windmill_6x12": {
+      "id": "carnival_windmill_6x12",
+      "name": "Carnival Windmill (6x12)",
+      "category": "obstacles",
+      "propRole": "playable",
+      "theme": "carnival_park",
+      "preserveMaterials": true,
+      "glbPath": "models/kit/carnival_windmill_6x12.glb",
+      "dimensions": [
+        7.2,
+        10.0,
+        12.0
+      ],
+      "turfWidth": 5.2,
+      "railHeight": 0.6,
+      "hasDynamicWalls": true,
+      "sockets": [
+        {
+          "id": "LOC_Socket_In",
+          "position": [
+            0,
+            0,
+            6.0
+          ],
+          "normal": [
+            0,
+            0,
+            1
+          ],
+          "type": "track_arcade_6m",
+          "elevation": 0.0
+        },
+        {
+          "id": "LOC_Socket_Out",
+          "position": [
+            0,
+            0,
+            -6.0
+          ],
+          "normal": [
+            0,
+            0,
+            -1
+          ],
+          "type": "track_arcade_6m",
+          "elevation": 0.0
+        }
+      ],
+      "tags": [
+        "obstacle",
+        "windmill",
+        "carnival",
+        "boardwalk"
+      ]
+    },
+    "prop_bigtop_gate_6m": {
+      "id": "prop_bigtop_gate_6m",
+      "name": "Big Top Gate",
+      "category": "props",
+      "propRole": "decorative",
+      "theme": "carnival_park",
+      "preserveMaterials": true,
+      "glbPath": "models/kit/prop_bigtop_gate_6m.glb",
+      "dimensions": [
+        6.4,
+        4.6,
+        1.4
+      ],
+      "turfWidth": 0,
+      "railHeight": 0,
+      "hasDynamicWalls": false,
+      "sockets": [],
+      "tags": [
+        "prop",
+        "carnival",
+        "arch",
+        "bigtop"
+      ]
+    },
+    "prop_bumper_peg_red": {
+      "id": "prop_bumper_peg_red",
+      "name": "Red Carnival Bumper",
+      "category": "props",
+      "propRole": "playable",
+      "theme": "carnival_park",
+      "preserveMaterials": true,
+      "glbPath": "models/kit/prop_bumper_peg_red.glb",
+      "dimensions": [
+        0.75,
+        0.8,
+        0.75
+      ],
+      "turfWidth": 0,
+      "railHeight": 0,
+      "hasDynamicWalls": false,
+      "sockets": [],
+      "tags": [
+        "prop",
+        "bumper",
+        "carnival"
+      ]
+    },
+    "terrain_waterfall_lagoon_12x12": {
+      "id": "terrain_waterfall_lagoon_12x12",
+      "name": "Waterfall Lagoon (12x12)",
+      "category": "terrain",
+      "propRole": "decorative",
+      "theme": "carnival_park",
+      "preserveMaterials": true,
+      "glbPath": "models/kit/terrain_waterfall_lagoon_12x12.glb",
+      "dimensions": [
+        9.0,
+        1.6,
+        11.5
+      ],
+      "turfWidth": 0,
+      "railHeight": 0,
+      "hasDynamicWalls": false,
+      "sockets": [],
+      "tags": [
+        "terrain",
+        "pond",
+        "waterfall",
+        "carnival"
+      ]
+    },
+    "prop_carnival_booster_pad": {
+      "id": "prop_carnival_booster_pad",
+      "name": "Carnival Booster Pad",
+      "category": "props",
+      "propRole": "playable",
+      "theme": "carnival_park",
+      "preserveMaterials": true,
+      "glbPath": "models/kit/prop_carnival_booster_pad.glb",
+      "dimensions": [
+        1.4,
+        0.12,
+        2.2
+      ],
+      "turfWidth": 0,
+      "railHeight": 0,
+      "hasDynamicWalls": false,
+      "sockets": [],
+      "tags": [
+        "prop",
+        "booster",
+        "playable",
+        "carnival"
+      ]
+    },
+    "prop_carnival_wedge_bumper": {
+      "id": "prop_carnival_wedge_bumper",
+      "name": "Carnival Wedge Bumper",
+      "category": "props",
+      "propRole": "playable",
+      "theme": "carnival_park",
+      "preserveMaterials": true,
+      "glbPath": "models/kit/prop_carnival_wedge_bumper.glb",
+      "dimensions": [
+        1.6,
+        0.55,
+        1.1
+      ],
+      "turfWidth": 0,
+      "railHeight": 0,
+      "hasDynamicWalls": false,
+      "sockets": [],
+      "tags": [
+        "prop",
+        "bumper",
+        "wedge",
+        "playable",
+        "carnival"
+      ]
+    },
+    "prop_rock_spire_large": {
+      "id": "prop_rock_spire_large",
+      "name": "Rock Spire (Large)",
+      "category": "props",
+      "propRole": "decorative",
+      "theme": "carnival_park",
+      "preserveMaterials": true,
+      "glbPath": "models/kit/prop_rock_spire_large.glb",
+      "dimensions": [3.85, 2.75, 2.12],
+      "turfWidth": 0,
+      "railHeight": 0,
+      "hasDynamicWalls": false,
+      "sockets": [],
+      "tags": ["prop", "nature", "rock", "stylized_rock", "large", "carnival"]
+    },
+    "prop_rock_massif_large": {
+      "id": "prop_rock_massif_large",
+      "name": "Rock Massif (Large)",
+      "category": "props",
+      "propRole": "decorative",
+      "theme": "carnival_park",
+      "preserveMaterials": true,
+      "glbPath": "models/kit/prop_rock_massif_large.glb",
+      "dimensions": [3.84, 2.58, 2.45],
+      "turfWidth": 0,
+      "railHeight": 0,
+      "hasDynamicWalls": false,
+      "sockets": [],
+      "tags": ["prop", "nature", "rock", "stylized_rock", "large", "carnival"]
+    },
+    "prop_rock_twin_crag_large": {
+      "id": "prop_rock_twin_crag_large",
+      "name": "Twin Crag (Large)",
+      "category": "props",
+      "propRole": "decorative",
+      "theme": "carnival_park",
+      "preserveMaterials": true,
+      "glbPath": "models/kit/prop_rock_twin_crag_large.glb",
+      "dimensions": [3.47, 2.9, 2.36],
+      "turfWidth": 0,
+      "railHeight": 0,
+      "hasDynamicWalls": false,
+      "sockets": [],
+      "tags": ["prop", "nature", "rock", "stylized_rock", "large", "carnival"]
+    },
+    "prop_rock_step_ridge_large": {
+      "id": "prop_rock_step_ridge_large",
+      "name": "Step Ridge (Large)",
+      "category": "props",
+      "propRole": "decorative",
+      "theme": "carnival_park",
+      "preserveMaterials": true,
+      "glbPath": "models/kit/prop_rock_step_ridge_large.glb",
+      "dimensions": [3.1, 2.56, 2.17],
+      "turfWidth": 0,
+      "railHeight": 0,
+      "hasDynamicWalls": false,
+      "sockets": [],
+      "tags": ["prop", "nature", "rock", "stylized_rock", "large", "carnival"]
+    },
+    "prop_rock_slabs_med": {
+      "id": "prop_rock_slabs_med",
+      "name": "Layered Slabs (Med)",
+      "category": "props",
+      "propRole": "decorative",
+      "theme": "carnival_park",
+      "preserveMaterials": true,
+      "glbPath": "models/kit/prop_rock_slabs_med.glb",
+      "dimensions": [2.86, 1.28, 1.57],
+      "turfWidth": 0,
+      "railHeight": 0,
+      "hasDynamicWalls": false,
+      "sockets": [],
+      "tags": ["prop", "nature", "rock", "stylized_rock", "medium", "carnival"]
+    },
+    "prop_rock_pillar_med": {
+      "id": "prop_rock_pillar_med",
+      "name": "Stone Pillar (Med)",
+      "category": "props",
+      "propRole": "decorative",
+      "theme": "carnival_park",
+      "preserveMaterials": true,
+      "glbPath": "models/kit/prop_rock_pillar_med.glb",
+      "dimensions": [1.64, 1.78, 1.48],
+      "turfWidth": 0,
+      "railHeight": 0,
+      "hasDynamicWalls": false,
+      "sockets": [],
+      "tags": ["prop", "nature", "rock", "stylized_rock", "medium", "carnival"]
+    },
+    "prop_rock_arch_cluster_med": {
+      "id": "prop_rock_arch_cluster_med",
+      "name": "Arch Cluster (Med)",
+      "category": "props",
+      "propRole": "decorative",
+      "theme": "carnival_park",
+      "preserveMaterials": true,
+      "glbPath": "models/kit/prop_rock_arch_cluster_med.glb",
+      "dimensions": [2.91, 1.96, 2.19],
+      "turfWidth": 0,
+      "railHeight": 0,
+      "hasDynamicWalls": false,
+      "sockets": [],
+      "tags": ["prop", "nature", "rock", "stylized_rock", "medium", "carnival"]
+    },
+    "prop_rock_slant_ledge_med": {
+      "id": "prop_rock_slant_ledge_med",
+      "name": "Slant Ledge (Med)",
+      "category": "props",
+      "propRole": "decorative",
+      "theme": "carnival_park",
+      "preserveMaterials": true,
+      "glbPath": "models/kit/prop_rock_slant_ledge_med.glb",
+      "dimensions": [3.14, 1.87, 1.86],
+      "turfWidth": 0,
+      "railHeight": 0,
+      "hasDynamicWalls": false,
+      "sockets": [],
+      "tags": ["prop", "nature", "rock", "stylized_rock", "medium", "carnival"]
+    },
+    "prop_rock_pyramid_crag_med": {
+      "id": "prop_rock_pyramid_crag_med",
+      "name": "Pyramid Crag (Med)",
+      "category": "props",
+      "propRole": "decorative",
+      "theme": "carnival_park",
+      "preserveMaterials": true,
+      "glbPath": "models/kit/prop_rock_pyramid_crag_med.glb",
+      "dimensions": [2.69, 2.37, 2.03],
+      "turfWidth": 0,
+      "railHeight": 0,
+      "hasDynamicWalls": false,
+      "sockets": [],
+      "tags": ["prop", "nature", "rock", "stylized_rock", "medium", "carnival"]
+    },
+    "prop_rock_split_ledge_small": {
+      "id": "prop_rock_split_ledge_small",
+      "name": "Split Ledge (Small)",
+      "category": "props",
+      "propRole": "decorative",
+      "theme": "carnival_park",
+      "preserveMaterials": true,
+      "glbPath": "models/kit/prop_rock_split_ledge_small.glb",
+      "dimensions": [2.09, 0.79, 1.38],
+      "turfWidth": 0,
+      "railHeight": 0,
+      "hasDynamicWalls": false,
+      "sockets": [],
+      "tags": ["prop", "nature", "rock", "stylized_rock", "small", "carnival"]
+    },
+    "prop_rock_tall_boulder_small": {
+      "id": "prop_rock_tall_boulder_small",
+      "name": "Tall Boulder (Small)",
+      "category": "props",
+      "propRole": "decorative",
+      "theme": "carnival_park",
+      "preserveMaterials": true,
+      "glbPath": "models/kit/prop_rock_tall_boulder_small.glb",
+      "dimensions": [1.28, 0.97, 1.18],
+      "turfWidth": 0,
+      "railHeight": 0,
+      "hasDynamicWalls": false,
+      "sockets": [],
+      "tags": ["prop", "nature", "rock", "stylized_rock", "small", "carnival"]
+    },
+    "prop_rock_wide_boulder_small": {
+      "id": "prop_rock_wide_boulder_small",
+      "name": "Wide Boulder (Small)",
+      "category": "props",
+      "propRole": "decorative",
+      "theme": "carnival_park",
+      "preserveMaterials": true,
+      "glbPath": "models/kit/prop_rock_wide_boulder_small.glb",
+      "dimensions": [1.49, 0.73, 1.23],
+      "turfWidth": 0,
+      "railHeight": 0,
+      "hasDynamicWalls": false,
+      "sockets": [],
+      "tags": ["prop", "nature", "rock", "stylized_rock", "small", "carnival"]
+    },
+    "prop_rock_block_stone_small": {
+      "id": "prop_rock_block_stone_small",
+      "name": "Block Stone (Small)",
+      "category": "props",
+      "propRole": "decorative",
+      "theme": "carnival_park",
+      "preserveMaterials": true,
+      "glbPath": "models/kit/prop_rock_block_stone_small.glb",
+      "dimensions": [0.94, 0.51, 0.9],
+      "turfWidth": 0,
+      "railHeight": 0,
+      "hasDynamicWalls": false,
+      "sockets": [],
+      "tags": ["prop", "nature", "rock", "stylized_rock", "small", "carnival"]
+    },
+    "prop_rock_wedge_stone_small": {
+      "id": "prop_rock_wedge_stone_small",
+      "name": "Wedge Stone (Small)",
+      "category": "props",
+      "propRole": "decorative",
+      "theme": "carnival_park",
+      "preserveMaterials": true,
+      "glbPath": "models/kit/prop_rock_wedge_stone_small.glb",
+      "dimensions": [0.87, 0.52, 0.93],
+      "turfWidth": 0,
+      "railHeight": 0,
+      "hasDynamicWalls": false,
+      "sockets": [],
+      "tags": ["prop", "nature", "rock", "stylized_rock", "small", "carnival"]
+    },
+    "prop_rock_flat_shard_small": {
+      "id": "prop_rock_flat_shard_small",
+      "name": "Flat Shard (Small)",
+      "category": "props",
+      "propRole": "decorative",
+      "theme": "carnival_park",
+      "preserveMaterials": true,
+      "glbPath": "models/kit/prop_rock_flat_shard_small.glb",
+      "dimensions": [1.03, 0.39, 0.89],
+      "turfWidth": 0,
+      "railHeight": 0,
+      "hasDynamicWalls": false,
+      "sockets": [],
+      "tags": ["prop", "nature", "rock", "stylized_rock", "small", "carnival"]
+    },
+    "carnival_split_lane_6x12": {
+      "id": "carnival_split_lane_6x12",
+      "name": "Carousel Split Island (6x12)",
+      "category": "obstacles",
+      "propRole": "playable",
+      "theme": "carnival_park",
+      "preserveMaterials": true,
+      "glbPath": "models/kit/carnival_split_lane_6x12.glb",
+      "dimensions": [6, 4.8, 12],
+      "turfWidth": 5.2,
+      "railHeight": 0.6,
+      "hasDynamicWalls": true,
+      "sockets": [
+        {
+          "id": "LOC_Socket_In",
+          "position": [0, 0, 6],
+          "normal": [0, 0, 1],
+          "type": "track_arcade_6m",
+          "elevation": 0
+        },
+        {
+          "id": "LOC_Socket_Out",
+          "position": [0, 0, -6],
+          "normal": [0, 0, -1],
+          "type": "track_arcade_6m",
+          "elevation": 0
+        }
+      ],
+      "tags": ["obstacle", "carousel", "split", "carnival"]
+    },
+    "carnival_tunnel_6x6": {
+      "id": "carnival_tunnel_6x6",
+      "name": "Funhouse Arch Tunnel (6m)",
+      "category": "obstacles",
+      "propRole": "playable",
+      "theme": "carnival_park",
+      "preserveMaterials": true,
+      "glbPath": "models/kit/carnival_tunnel_6x6.glb",
+      "dimensions": [6, 4, 6],
+      "turfWidth": 5.2,
+      "railHeight": 0.6,
+      "hasDynamicWalls": true,
+      "sockets": [
+        {
+          "id": "LOC_Socket_In",
+          "position": [0, 0, 3],
+          "normal": [0, 0, 1],
+          "type": "track_arcade_6m",
+          "elevation": 0
+        },
+        {
+          "id": "LOC_Socket_Out",
+          "position": [0, 0, -3],
+          "normal": [0, 0, -1],
+          "type": "track_arcade_6m",
+          "elevation": 0
+        }
+      ],
+      "tags": ["obstacle", "tunnel", "funhouse", "carnival"]
+    },
+    "prop_carnival_hoop_6m": {
+      "id": "prop_carnival_hoop_6m",
+      "name": "Star Circus Hoop",
+      "category": "props",
+      "propRole": "decorative",
+      "theme": "carnival_park",
+      "preserveMaterials": true,
+      "glbPath": "models/kit/prop_carnival_hoop_6m.glb",
+      "dimensions": [6.4, 6.4, 1.2],
+      "turfWidth": 0,
+      "railHeight": 0,
+      "hasDynamicWalls": false,
+      "sockets": [],
+      "tags": ["prop", "carnival", "arch", "hoop"]
+    },
+    "prop_carnival_tent_pavilion": {
+      "id": "prop_carnival_tent_pavilion",
+      "name": "Big Top Pavilion Tent",
+      "category": "props",
+      "propRole": "decorative",
+      "theme": "carnival_park",
+      "preserveMaterials": true,
+      "glbPath": "models/kit/prop_carnival_tent_pavilion.glb",
+      "dimensions": [5.7, 6.2, 5.7],
+      "turfWidth": 0,
+      "railHeight": 0,
+      "hasDynamicWalls": false,
+      "sockets": [],
+      "tags": ["prop", "carnival", "tent", "pavilion"]
+    },
+    "prop_bumper_star_pink": {
+      "id": "prop_bumper_star_pink",
+      "name": "Pink Star Bumper",
+      "category": "props",
+      "propRole": "playable",
+      "theme": "carnival_park",
+      "preserveMaterials": true,
+      "glbPath": "models/kit/prop_bumper_star_pink.glb",
+      "dimensions": [1.14, 0.78, 1.14],
+      "turfWidth": 0,
+      "railHeight": 0,
+      "hasDynamicWalls": false,
+      "sockets": [],
+      "tags": ["prop", "bumper", "star", "playable", "carnival"]
+    }
+  }
+}

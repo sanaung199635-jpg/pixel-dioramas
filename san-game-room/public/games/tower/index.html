@@ -1,0 +1,14 @@
+<!doctype html><html lang="zh-CN"><head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self' data: blob:; script-src 'self' 'unsafe-inline' 'unsafe-eval' 'wasm-unsafe-eval' data: blob:; style-src 'self' 'unsafe-inline' data:; connect-src 'self' data: blob:; media-src 'self' data: blob:; img-src 'self' data: blob:; font-src 'self' data:; worker-src 'self' blob: data:; form-action 'none'; base-uri 'none'">
+<script src="../_runtime/shim.js"></script>
+<script src="adapter.js"></script>
+<title>Tower Game</title>
+<style>html,body{margin:0;height:100%;overflow:hidden;background:#5d6687;font-family:"Microsoft YaHei","PingFang SC",sans-serif}#bg{position:absolute;inset:0;background:linear-gradient(#cfeaf7 0,#bfe5f6 45%,#5d6687 100%)}#bg:before,#bg:after{content:"";position:absolute;bottom:0;width:100%;height:42%;opacity:.35;background:repeating-linear-gradient(90deg,#7fa9bf 0 90px,transparent 90px 120px,#6d95ad 120px 230px,transparent 230px 250px)}#bg:after{height:30%;opacity:.5}#box{position:absolute;top:0;height:100%;left:50%;transform:translateX(-50%);box-shadow:0 0 80px rgba(20,30,60,.6)}canvas{display:block}
+.side{position:absolute;top:50%;transform:translateY(-50%);width:340px;text-align:center;color:#fff;text-shadow:0 3px 14px rgba(20,30,60,.7)}.side b{display:block;font-size:92px}.side small{font-size:30px}
+.o{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff;background:rgba(30,40,80,.45);text-shadow:0 5px 20px rgba(0,0,0,.5)}.o h1{font-size:104px;margin:0}.o p{font-size:38px}[hidden]{display:none!important}</style></head>
+<body><div id="bg"></div><div id="box"><canvas id="canvas"></canvas></div>
+<div class="side" style="left:60px"><small>得分</small><b id="sc">0</b></div><div class="side" style="right:60px"><small>层数</small><b id="fl">0</b></div>
+<div class="o" id="intro"><h1>盖楼高手</h1><p>看准时机放下楼层，叠得越准分越高</p><p>按 <b>✕</b> 开始</p></div>
+<div class="o" id="over" hidden><h1>大楼完工</h1><p id="res"></p><p>按 <b>✕</b> 再来一局</p></div>
+<script src="main.js"></script><script src="boot.js"></script></body></html>

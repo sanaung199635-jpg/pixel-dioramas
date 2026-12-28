@@ -1,0 +1,45 @@
+真实扫描材质，来自 ambientCG（Lennart Demes），以 CC0 1.0（公有领域贡献）发布，可自由使用，无需署名。
+文件已压缩为 KTX2 随项目打包，运行时不联网下载。
+
+微水泥墙面 — Concrete034
+  https://ambientcg.com/view?id=Concrete034
+墙面涂料 — Plaster001
+  https://ambientcg.com/view?id=Plaster001
+沙发织物 — Fabric030
+  https://ambientcg.com/view?id=Fabric030
+地毯 — Carpet016
+  https://ambientcg.com/view?id=Carpet016
+针织布（搭毯、袖口） — Fabric045
+  https://ambientcg.com/view?id=Fabric045
+拉丝金属 — Metal009
+  https://ambientcg.com/view?id=Metal009
+音箱网布 — Fabric039
+  https://ambientcg.com/view?id=Fabric039
+皮革 — Leather026
+  https://ambientcg.com/view?id=Leather026
+夜景楼面 — Facade018B
+  https://ambientcg.com/view?id=Facade018B
+夜景楼面 — Facade020B
+  https://ambientcg.com/view?id=Facade020B
+夜景楼面 — Facade019B
+  https://ambientcg.com/view?id=Facade019B
+夜景楼面 — Facade021B
+  https://ambientcg.com/view?id=Facade021B
+夜景楼面 — Facade022B
+  https://ambientcg.com/view?id=Facade022B
+夜景楼面 — Facade024B
+  https://ambientcg.com/view?id=Facade024B
+夜景楼面 — Facade025B
+  https://ambientcg.com/view?id=Facade025B
+夜景楼面 — Facade017
+  https://ambientcg.com/view?id=Facade017
+夜景楼面 — Facade013
+  https://ambientcg.com/view?id=Facade013
+夜景楼面 — Facade023B
+  https://ambientcg.com/view?id=Facade023B
+夜景楼面 — Facade006
+  https://ambientcg.com/view?id=Facade006
+夜景楼面 — Facade012
+  https://ambientcg.com/view?id=Facade012
+
+许可：https://docs.ambientcg.com/license/  ·  https://creativecommons.org/publicdomain/zero/1.0/
