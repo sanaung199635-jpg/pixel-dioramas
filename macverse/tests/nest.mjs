@@ -1,0 +1,30 @@
+// 递归电脑：逐层进入第 2、3、4 层并返回。
+import { launch, URL_, M, O, ready } from './lib.mjs'
+const { browser, page, errors } = await launch({ w: 1440, h: 900 })
+const ok = (n, v) => console.log(v ? 'PASS' : 'FAIL', n)
+await page.goto(URL_); await ready(page)
+const flat = (d) => page.waitForFunction((d) => window.__macverse.layer(d).machine.getState().flat, d, { timeout: 15000 })
+const T0 = Date.now()
+for (let d = 1; d <= 3; d++) {
+  await M(page, { introT: 43 }, d); await page.waitForTimeout(500)
+  await M(page, { intro: false, introPower: null, power: 'desktop', mode: 'operate' }, d); await flat(d)
+  await page.waitForTimeout(500)
+  await O(page, (s) => { s.set({ welcomed: true }); s.open('notes'); s.open('safari', { url: 'macverse.local' }) }, null, d)
+  if (d < 4) await page.waitForSelector(`[data-machine="${d + 1}"] canvas`, { timeout: 20000 })
+  await page.waitForTimeout(2600)
+  await page.screenshot({ path: `tests/shots/n${d}.jpg`, type: 'jpeg', quality: 80 })
+  ok(`第 ${d + 1} 层电脑已渲染`, await page.locator(`[data-machine="${d + 1}"]`).isVisible())
+}
+await M(page, { introT: 43 }, 4); await page.waitForTimeout(500)
+await M(page, { intro: false, introPower: null, power: 'desktop', mode: 'operate' }, 4); await flat(4)
+await O(page, (s) => { s.set({ welcomed: true }); s.open('safari', { url: 'macverse.local' }) }, null, 4)
+await page.waitForTimeout(1500); await page.screenshot({ path: 'tests/shots/n4.jpg', type: 'jpeg', quality: 80 })
+ok('第 4 层显示深度上限', await page.getByText('已到达第 4 层').isVisible())
+ok('画布数量 = 4', (await page.locator('canvas[data-engine]').count()) === 4)
+ok('各层窗口相互独立', JSON.stringify(await page.evaluate(() => [1, 2, 3, 4].map((d) => window.__macverse.layer(d).os.getState().wins.map((w) => w.app).join()))) === JSON.stringify(['notes,safari', 'notes,safari', 'notes,safari', 'safari']))
+for (let d = 4; d > 1; d--) { await page.locator(`.os[data-depth="${d}"] > .session > .chrome .menubar button.pill`, { hasText: '返回第' }).evaluate((e) => e.click()); await page.waitForTimeout(500) ; ok(`返回第 ${d - 1} 层`, await page.evaluate((d) => window.__macverse.layers.getState().focus === d && !window.__macverse.layer(d).os.getState().wins.some((w) => w.immersive), d - 1)) }
+await page.waitForTimeout(600); await page.screenshot({ path: 'tests/shots/n5.jpg', type: 'jpeg', quality: 80 })
+await O(page, (s) => s.wins.filter((w) => w.app === 'safari').forEach((w) => s.close(w.id))); await page.waitForTimeout(900)
+ok('关闭 Safari 后释放内层画布', (await page.locator('canvas[data-engine]').count()) === 1)
+console.log('errors', errors.filter((e) => !/Clock/.test(e)).join('\n').slice(0, 1500) || 'none', Date.now() - T0, 'ms')
+await browser.close()
